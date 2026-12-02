@@ -1,0 +1,24 @@
+{
+  "contract": {
+    "required": [
+      "event"
+    ],
+    "retention": {
+      "internal_note": "archive"
+    }
+  },
+  "flags": [
+    "f1",
+    "f2"
+  ],
+  "allowed": [
+    {
+      "f1": true,
+      "f2": false
+    }
+  ],
+  "alteration": {
+    "definition": "summary-v2",
+    "replaces": "summary-v1"
+  }
+}
