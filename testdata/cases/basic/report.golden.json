@@ -1,0 +1,427 @@
+{
+  "tool": "logreview",
+  "schema": "logreview.report/v1",
+  "case_name": "basic-compliant-equivalent",
+  "verdict": "compliant",
+  "summary": {
+    "contracts": 2,
+    "flags": 3,
+    "legal_combinations": 6,
+    "config_sets": 2,
+    "config_records": 8,
+    "claims": 24,
+    "required_checks": 16,
+    "protected_checks": 4,
+    "hold_checks": 20,
+    "violation_checks": 0,
+    "unknown_checks": 0,
+    "counterexample_total": 0
+  },
+  "checks": [
+    {
+      "id": "required:v1/evt-event/event",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "evt-event",
+      "output": "event",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 48,
+        "present": 48
+      }
+    },
+    {
+      "id": "required:v1/evt-trace/trace.eventId",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "evt-trace",
+      "output": "trace.eventId",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 48,
+        "present": 48
+      }
+    },
+    {
+      "id": "required:v1/user-name/user.name",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "user-name",
+      "output": "user.name",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 48,
+        "present": 48
+      }
+    },
+    {
+      "id": "required:v1/user-tier/user.tier",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "user-tier",
+      "output": "user.tier",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 48,
+        "present": 48
+      }
+    },
+    {
+      "id": "protected_retention:v1/user-ssn/user.ssn",
+      "kind": "protected_retention",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "user-ssn",
+      "output": "user.ssn",
+      "status": "hold",
+      "reason": "retention cold \u003c= designated cap cold",
+      "evidence": {
+        "protected": true,
+        "retention": "cold",
+        "cap": "cold",
+        "effective_cap": "cold",
+        "source_caps": [
+          "cold"
+        ],
+        "output_rank": 3,
+        "cap_rank": 3
+      }
+    },
+    {
+      "id": "protected_retention:v1/user-phone/user.phone",
+      "kind": "protected_retention",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "user-phone",
+      "output": "user.phone",
+      "status": "hold",
+      "reason": "retention warm \u003c= designated cap warm",
+      "evidence": {
+        "protected": true,
+        "retention": "warm",
+        "cap": "warm",
+        "effective_cap": "warm",
+        "source_caps": [
+          "warm"
+        ],
+        "output_rank": 2,
+        "cap_rank": 2
+      }
+    },
+    {
+      "id": "required:v1/summary/summary.title",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "summary",
+      "output": "summary.title",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 48,
+        "present": 48
+      }
+    },
+    {
+      "id": "required:v1/summary/summary.count",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "summary",
+      "output": "summary.count",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 48,
+        "present": 48
+      }
+    },
+    {
+      "id": "required:v1/base-meta/base.env",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "base-meta",
+      "output": "base.env",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 48,
+        "present": 48
+      }
+    },
+    {
+      "id": "required:v1/base-meta/base.region",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "base-meta",
+      "output": "base.region",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 48,
+        "present": 48
+      }
+    },
+    {
+      "id": "required:v2/evt-event/event",
+      "kind": "required_persistence",
+      "contract": "v2",
+      "contract_version": "2.0.0",
+      "entry": "evt-event",
+      "output": "event",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 48,
+        "present": 48
+      }
+    },
+    {
+      "id": "required:v2/evt-trace/trace.eventId",
+      "kind": "required_persistence",
+      "contract": "v2",
+      "contract_version": "2.0.0",
+      "entry": "evt-trace",
+      "output": "trace.eventId",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 48,
+        "present": 48
+      }
+    },
+    {
+      "id": "required:v2/user-name/user.name",
+      "kind": "required_persistence",
+      "contract": "v2",
+      "contract_version": "2.0.0",
+      "entry": "user-name",
+      "output": "user.name",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 48,
+        "present": 48
+      }
+    },
+    {
+      "id": "required:v2/user-tier/user.tier",
+      "kind": "required_persistence",
+      "contract": "v2",
+      "contract_version": "2.0.0",
+      "entry": "user-tier",
+      "output": "user.tier",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 48,
+        "present": 48
+      }
+    },
+    {
+      "id": "protected_retention:v2/user-ssn/user.ssn",
+      "kind": "protected_retention",
+      "contract": "v2",
+      "contract_version": "2.0.0",
+      "entry": "user-ssn",
+      "output": "user.ssn",
+      "status": "hold",
+      "reason": "retention cold \u003c= designated cap cold",
+      "evidence": {
+        "protected": true,
+        "retention": "cold",
+        "cap": "cold",
+        "effective_cap": "cold",
+        "source_caps": [
+          "cold"
+        ],
+        "output_rank": 3,
+        "cap_rank": 3
+      }
+    },
+    {
+      "id": "protected_retention:v2/user-phone/user.phone",
+      "kind": "protected_retention",
+      "contract": "v2",
+      "contract_version": "2.0.0",
+      "entry": "user-phone",
+      "output": "user.phone",
+      "status": "hold",
+      "reason": "retention warm \u003c= designated cap warm",
+      "evidence": {
+        "protected": true,
+        "retention": "warm",
+        "cap": "warm",
+        "effective_cap": "warm",
+        "source_caps": [
+          "warm"
+        ],
+        "output_rank": 2,
+        "cap_rank": 2
+      }
+    },
+    {
+      "id": "required:v2/summary/summary.title",
+      "kind": "required_persistence",
+      "contract": "v2",
+      "contract_version": "2.0.0",
+      "entry": "summary",
+      "output": "summary.title",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 48,
+        "present": 48
+      }
+    },
+    {
+      "id": "required:v2/summary/summary.count",
+      "kind": "required_persistence",
+      "contract": "v2",
+      "contract_version": "2.0.0",
+      "entry": "summary",
+      "output": "summary.count",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 48,
+        "present": 48
+      }
+    },
+    {
+      "id": "required:v2/base-meta/base.env",
+      "kind": "required_persistence",
+      "contract": "v2",
+      "contract_version": "2.0.0",
+      "entry": "base-meta",
+      "output": "base.env",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 48,
+        "present": 48
+      }
+    },
+    {
+      "id": "required:v2/base-meta/base.region",
+      "kind": "required_persistence",
+      "contract": "v2",
+      "contract_version": "2.0.0",
+      "entry": "base-meta",
+      "output": "base.region",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 48,
+        "present": 48
+      }
+    }
+  ],
+  "equivalence": {
+    "equivalent": true,
+    "contract_a": "v1",
+    "contract_a_version": "1.0.0",
+    "contract_b": "v2",
+    "contract_b_version": "2.0.0",
+    "compared_entries": 9,
+    "divergent_entries": 0,
+    "release_scope": {
+      "contract_a": "v1",
+      "releases_a": [
+        {
+          "id": "rel-2026-01",
+          "released_at": "2026-01-20"
+        },
+        {
+          "id": "rel-2026-05",
+          "released_at": "2026-05-15"
+        }
+      ],
+      "contract_b": "v2",
+      "releases_b": [
+        {
+          "id": "rel-2026-09",
+          "released_at": "2026-09-01"
+        }
+      ],
+      "affected_release_ids": [
+        "rel-2026-09"
+      ],
+      "summary": "divergence between contract v1 and v2 affects B-side releases rel-2026-09 (contract v2); A-side releases rel-2026-01, rel-2026-05 remain on v1"
+    },
+    "signature_hash": "5ac4d3ff2665439c4e6027e0613170a31e3aa7f57f8264b936639923af5d4d3a"
+  },
+  "proof": {
+    "mode": "brute",
+    "auto_selected": true,
+    "legal_combinations": 6,
+    "config_records": 8,
+    "claims": 24,
+    "naive_claim_evaluations": 1152,
+    "naive_steps": 1740,
+    "combo_expansions": [
+      {
+        "combo_key": "f_pii=false,f_extra=false,f_audit=false",
+        "evaluations": 192,
+        "steps": 266
+      },
+      {
+        "combo_key": "f_pii=false,f_extra=true,f_audit=false",
+        "evaluations": 192,
+        "steps": 266
+      },
+      {
+        "combo_key": "f_pii=false,f_extra=true,f_audit=true",
+        "evaluations": 192,
+        "steps": 282
+      },
+      {
+        "combo_key": "f_pii=true,f_extra=false,f_audit=false",
+        "evaluations": 192,
+        "steps": 298
+      },
+      {
+        "combo_key": "f_pii=true,f_extra=false,f_audit=true",
+        "evaluations": 192,
+        "steps": 314
+      },
+      {
+        "combo_key": "f_pii=true,f_extra=true,f_audit=true",
+        "evaluations": 192,
+        "steps": 314
+      }
+    ],
+    "crosscheck": {
+      "mode": "shared",
+      "agree": true,
+      "compared_checks": 20
+    }
+  },
+  "canonical_hash": "5f96626f0f93043df54cde7663a56650ea0099866977aca2d94b02074327c9a1"
+}

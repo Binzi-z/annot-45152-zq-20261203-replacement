@@ -1,0 +1,1794 @@
+{
+  "schema": "logreview.case/v1",
+  "name": "scale-shared-representation",
+  "description": "Scale input: 16 declared combos x 24 records x 28 claims with shared defs; exercises the memoised proof graph and the delete-one-declaration node delta.",
+  "flags": [
+    "f0",
+    "f1",
+    "f2",
+    "f3",
+    "f4"
+  ],
+  "allowed": [
+    {
+      "f0": false,
+      "f1": false,
+      "f2": false,
+      "f3": false,
+      "f4": false
+    },
+    {
+      "f0": true,
+      "f1": false,
+      "f2": false,
+      "f3": false,
+      "f4": false
+    },
+    {
+      "f0": false,
+      "f1": true,
+      "f2": false,
+      "f3": false,
+      "f4": false
+    },
+    {
+      "f0": true,
+      "f1": true,
+      "f2": false,
+      "f3": false,
+      "f4": false
+    },
+    {
+      "f0": false,
+      "f1": false,
+      "f2": true,
+      "f3": false,
+      "f4": false
+    },
+    {
+      "f0": true,
+      "f1": false,
+      "f2": true,
+      "f3": false,
+      "f4": false
+    },
+    {
+      "f0": false,
+      "f1": true,
+      "f2": true,
+      "f3": false,
+      "f4": false
+    },
+    {
+      "f0": true,
+      "f1": true,
+      "f2": true,
+      "f3": false,
+      "f4": false
+    },
+    {
+      "f0": false,
+      "f1": false,
+      "f2": false,
+      "f3": true,
+      "f4": false
+    },
+    {
+      "f0": true,
+      "f1": false,
+      "f2": false,
+      "f3": true,
+      "f4": false
+    },
+    {
+      "f0": false,
+      "f1": true,
+      "f2": false,
+      "f3": true,
+      "f4": false
+    },
+    {
+      "f0": true,
+      "f1": true,
+      "f2": false,
+      "f3": true,
+      "f4": false
+    },
+    {
+      "f0": false,
+      "f1": false,
+      "f2": true,
+      "f3": true,
+      "f4": false
+    },
+    {
+      "f0": true,
+      "f1": false,
+      "f2": true,
+      "f3": true,
+      "f4": false
+    },
+    {
+      "f0": false,
+      "f1": true,
+      "f2": true,
+      "f3": true,
+      "f4": false
+    },
+    {
+      "f0": true,
+      "f1": true,
+      "f2": true,
+      "f3": true,
+      "f4": false
+    }
+  ],
+  "contract_order": [
+    "v1"
+  ],
+  "contracts": {
+    "v1": {
+      "version": "1.0.0",
+      "released_at": "2026-03-01",
+      "entries": [
+        {
+          "id": "direct-00",
+          "output": "out.d00",
+          "required": true,
+          "retention": "hot",
+          "sources": [
+            {
+              "path": "direct.d00"
+            }
+          ]
+        },
+        {
+          "id": "direct-01",
+          "output": "out.d01",
+          "required": true,
+          "retention": "hot",
+          "sources": [
+            {
+              "path": "direct.d01"
+            }
+          ]
+        },
+        {
+          "id": "direct-02",
+          "output": "out.d02",
+          "required": true,
+          "retention": "hot",
+          "sources": [
+            {
+              "path": "direct.d02"
+            }
+          ]
+        },
+        {
+          "id": "direct-03",
+          "output": "out.d03",
+          "required": true,
+          "retention": "hot",
+          "sources": [
+            {
+              "path": "direct.d03"
+            }
+          ]
+        },
+        {
+          "id": "direct-04",
+          "output": "out.d04",
+          "required": true,
+          "retention": "hot",
+          "sources": [
+            {
+              "path": "direct.d04"
+            }
+          ]
+        },
+        {
+          "id": "direct-05",
+          "output": "out.d05",
+          "required": true,
+          "retention": "hot",
+          "sources": [
+            {
+              "path": "direct.d05"
+            }
+          ]
+        },
+        {
+          "id": "direct-06",
+          "output": "out.d06",
+          "required": true,
+          "retention": "hot",
+          "sources": [
+            {
+              "path": "direct.d06"
+            }
+          ]
+        },
+        {
+          "id": "direct-07",
+          "output": "out.d07",
+          "required": true,
+          "retention": "hot",
+          "sources": [
+            {
+              "path": "direct.d07"
+            }
+          ]
+        },
+        {
+          "id": "direct-08",
+          "output": "out.d08",
+          "required": true,
+          "retention": "hot",
+          "sources": [
+            {
+              "path": "direct.d08"
+            }
+          ]
+        },
+        {
+          "id": "direct-09",
+          "output": "out.d09",
+          "required": true,
+          "retention": "hot",
+          "sources": [
+            {
+              "path": "direct.d09"
+            }
+          ]
+        },
+        {
+          "id": "direct-10",
+          "output": "out.d10",
+          "required": true,
+          "retention": "hot",
+          "sources": [
+            {
+              "path": "direct.d10"
+            }
+          ]
+        },
+        {
+          "id": "direct-11",
+          "output": "out.d11",
+          "required": true,
+          "retention": "hot",
+          "sources": [
+            {
+              "path": "direct.d11"
+            }
+          ]
+        },
+        {
+          "id": "direct-12",
+          "output": "out.d12",
+          "required": true,
+          "retention": "hot",
+          "sources": [
+            {
+              "path": "direct.d12"
+            }
+          ]
+        },
+        {
+          "id": "direct-13",
+          "output": "out.d13",
+          "required": true,
+          "retention": "hot",
+          "sources": [
+            {
+              "path": "direct.d13"
+            }
+          ]
+        },
+        {
+          "id": "direct-14",
+          "output": "out.d14",
+          "required": true,
+          "retention": "hot",
+          "sources": [
+            {
+              "path": "direct.d14"
+            }
+          ]
+        },
+        {
+          "id": "direct-15",
+          "output": "out.d15",
+          "required": true,
+          "retention": "hot",
+          "sources": [
+            {
+              "path": "direct.d15"
+            }
+          ]
+        },
+        {
+          "id": "grp-nest-a",
+          "use_def": "d-nest",
+          "output": "nest-a"
+        },
+        {
+          "id": "grp-nest-b",
+          "use_def": "d-nest",
+          "output": "nest-b"
+        },
+        {
+          "id": "grp-merge-a",
+          "use_def": "d-merge",
+          "output": "merge-a"
+        },
+        {
+          "id": "grp-merge-b",
+          "use_def": "d-merge",
+          "output": "merge-b"
+        },
+        {
+          "id": "grp-cond",
+          "use_def": "d-cond",
+          "output": "cond-root"
+        }
+      ]
+    }
+  },
+  "defs": {
+    "d-cond": {
+      "id": "d-cond",
+      "fields": [
+        {
+          "id": "cond-c1",
+          "output": "c1",
+          "retention": "cold",
+          "when": {
+            "all": [
+              {
+                "flag": "f0",
+                "op": "true"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "path": "c.c1"
+            }
+          ]
+        },
+        {
+          "id": "cond-c2",
+          "output": "c2",
+          "retention": "cold",
+          "when": {
+            "all": [
+              {
+                "flag": "f1",
+                "op": "true"
+              },
+              {
+                "path": "c.has",
+                "op": "exists"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "path": "c.c2"
+            }
+          ]
+        }
+      ]
+    },
+    "d-merge": {
+      "id": "d-merge",
+      "merge": "deep",
+      "fields": [
+        {
+          "id": "merge-obj",
+          "output": "obj",
+          "retention": "warm",
+          "sources": [
+            {
+              "path": "m.objA"
+            },
+            {
+              "path": "m.objB"
+            }
+          ],
+          "merge": "deep"
+        },
+        {
+          "id": "merge-tag",
+          "output": "tag",
+          "required": true,
+          "retention": "warm",
+          "default": "untagged",
+          "sources": [
+            {
+              "path": "m.tag",
+              "retention": "warm"
+            }
+          ]
+        }
+      ]
+    },
+    "d-nest": {
+      "id": "d-nest",
+      "merge": "deep",
+      "fields": [
+        {
+          "id": "nest-n1",
+          "output": "n1",
+          "required": true,
+          "retention": "warm",
+          "sources": [
+            {
+              "path": "s.n1",
+              "retention": "warm"
+            }
+          ]
+        },
+        {
+          "id": "nest-n2",
+          "output": "n2",
+          "required": true,
+          "retention": "warm",
+          "default": 0,
+          "sources": [
+            {
+              "path": "s.n2",
+              "retention": "warm"
+            }
+          ]
+        },
+        {
+          "id": "nest-n3",
+          "output": "n3",
+          "required": true,
+          "retention": "warm",
+          "sources": [
+            {
+              "path": "s.n3",
+              "retention": "warm"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "releases": [
+    {
+      "id": "rel-scale",
+      "contract": "v1",
+      "released_at": "2026-03-10"
+    }
+  ],
+  "config_sets": [
+    {
+      "id": "scale-alpha",
+      "records": [
+        {
+          "c": {
+            "c1": "c1-0-00",
+            "c2": "c2-0-00",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-cn",
+            "region": "region-00"
+          },
+          "direct": {
+            "d00": "direct-0-00-00",
+            "d01": "direct-0-00-01",
+            "d02": "direct-0-00-02",
+            "d03": "direct-0-00-03",
+            "d04": "direct-0-00-04",
+            "d05": "direct-0-00-05",
+            "d06": "direct-0-00-06",
+            "d07": "direct-0-00-07",
+            "d08": "direct-0-00-08",
+            "d09": "direct-0-00-09",
+            "d10": "direct-0-00-10",
+            "d11": "direct-0-00-11",
+            "d12": "direct-0-00-12",
+            "d13": "direct-0-00-13",
+            "d14": "direct-0-00-14",
+            "d15": "direct-0-00-15"
+          },
+          "id": "scale-alpha-01",
+          "log": {
+            "event": "evt-00",
+            "event_id": "eid-0-00"
+          },
+          "m": {
+            "objA": {
+              "idx": 0,
+              "set": 0,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 0,
+              "set": 0,
+              "side": "B"
+            },
+            "tag": "tag-0-00"
+          },
+          "s": {
+            "n1": "n1-0-00",
+            "n3": "n3-0-00"
+          },
+          "user": {
+            "name": "user-0-00"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-0-01",
+            "c2": "c2-0-01",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-cn",
+            "region": "region-01"
+          },
+          "direct": {
+            "d00": "direct-0-01-00",
+            "d01": "direct-0-01-01",
+            "d02": "direct-0-01-02",
+            "d03": "direct-0-01-03",
+            "d04": "direct-0-01-04",
+            "d05": "direct-0-01-05",
+            "d06": "direct-0-01-06",
+            "d07": "direct-0-01-07",
+            "d08": "direct-0-01-08",
+            "d09": "direct-0-01-09",
+            "d10": "direct-0-01-10",
+            "d11": "direct-0-01-11",
+            "d12": "direct-0-01-12",
+            "d13": "direct-0-01-13",
+            "d14": "direct-0-01-14",
+            "d15": "direct-0-01-15"
+          },
+          "id": "scale-alpha-02",
+          "log": {
+            "event": "evt-01",
+            "event_id": "eid-0-01"
+          },
+          "m": {
+            "objA": {
+              "idx": 1,
+              "set": 0,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 1,
+              "set": 0,
+              "side": "B"
+            },
+            "tag": "tag-0-01"
+          },
+          "s": {
+            "n1": "n1-0-01",
+            "n2": "n2-0-01",
+            "n3": "n3-0-01"
+          },
+          "user": {
+            "name": "user-0-01"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-0-02",
+            "c2": "c2-0-02",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-cn",
+            "region": "region-02"
+          },
+          "direct": {
+            "d00": "direct-0-02-00",
+            "d01": "direct-0-02-01",
+            "d02": "direct-0-02-02",
+            "d03": "direct-0-02-03",
+            "d04": "direct-0-02-04",
+            "d05": "direct-0-02-05",
+            "d06": "direct-0-02-06",
+            "d07": "direct-0-02-07",
+            "d08": "direct-0-02-08",
+            "d09": "direct-0-02-09",
+            "d10": "direct-0-02-10",
+            "d11": "direct-0-02-11",
+            "d12": "direct-0-02-12",
+            "d13": "direct-0-02-13",
+            "d14": "direct-0-02-14",
+            "d15": "direct-0-02-15"
+          },
+          "id": "scale-alpha-03",
+          "log": {
+            "event": "evt-02",
+            "event_id": "eid-0-02"
+          },
+          "m": {
+            "objA": {
+              "idx": 2,
+              "set": 0,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 2,
+              "set": 0,
+              "side": "B"
+            },
+            "tag": "tag-0-02"
+          },
+          "s": {
+            "n1": "n1-0-02",
+            "n2": "n2-0-02",
+            "n3": "n3-0-02"
+          },
+          "user": {
+            "name": "user-0-02"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-0-03",
+            "c2": "c2-0-03",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-cn",
+            "region": "region-03"
+          },
+          "direct": {
+            "d00": "direct-0-03-00",
+            "d01": "direct-0-03-01",
+            "d02": "direct-0-03-02",
+            "d03": "direct-0-03-03",
+            "d04": "direct-0-03-04",
+            "d05": "direct-0-03-05",
+            "d06": "direct-0-03-06",
+            "d07": "direct-0-03-07",
+            "d08": "direct-0-03-08",
+            "d09": "direct-0-03-09",
+            "d10": "direct-0-03-10",
+            "d11": "direct-0-03-11",
+            "d12": "direct-0-03-12",
+            "d13": "direct-0-03-13",
+            "d14": "direct-0-03-14",
+            "d15": "direct-0-03-15"
+          },
+          "id": "scale-alpha-04",
+          "log": {
+            "event": "evt-03",
+            "event_id": "eid-0-03"
+          },
+          "m": {
+            "objA": {
+              "idx": 3,
+              "set": 0,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 3,
+              "set": 0,
+              "side": "B"
+            },
+            "tag": "tag-0-03"
+          },
+          "s": {
+            "n1": "n1-0-03",
+            "n2": "n2-0-03",
+            "n3": "n3-0-03"
+          },
+          "user": {
+            "name": "user-0-03"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-0-04",
+            "c2": "c2-0-04",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-cn",
+            "region": "region-04"
+          },
+          "direct": {
+            "d00": "direct-0-04-00",
+            "d01": "direct-0-04-01",
+            "d02": "direct-0-04-02",
+            "d03": "direct-0-04-03",
+            "d04": "direct-0-04-04",
+            "d05": "direct-0-04-05",
+            "d06": "direct-0-04-06",
+            "d07": "direct-0-04-07",
+            "d08": "direct-0-04-08",
+            "d09": "direct-0-04-09",
+            "d10": "direct-0-04-10",
+            "d11": "direct-0-04-11",
+            "d12": "direct-0-04-12",
+            "d13": "direct-0-04-13",
+            "d14": "direct-0-04-14",
+            "d15": "direct-0-04-15"
+          },
+          "id": "scale-alpha-05",
+          "log": {
+            "event": "evt-04",
+            "event_id": "eid-0-04"
+          },
+          "m": {
+            "objA": {
+              "idx": 4,
+              "set": 0,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 4,
+              "set": 0,
+              "side": "B"
+            },
+            "tag": "tag-0-04"
+          },
+          "s": {
+            "n1": "n1-0-04",
+            "n2": "n2-0-04",
+            "n3": "n3-0-04"
+          },
+          "user": {
+            "name": "user-0-04"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-0-05",
+            "c2": "c2-0-05",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-cn",
+            "region": "region-05"
+          },
+          "direct": {
+            "d00": "direct-0-05-00",
+            "d01": "direct-0-05-01",
+            "d02": "direct-0-05-02",
+            "d03": "direct-0-05-03",
+            "d04": "direct-0-05-04",
+            "d05": "direct-0-05-05",
+            "d06": "direct-0-05-06",
+            "d07": "direct-0-05-07",
+            "d08": "direct-0-05-08",
+            "d09": "direct-0-05-09",
+            "d10": "direct-0-05-10",
+            "d11": "direct-0-05-11",
+            "d12": "direct-0-05-12",
+            "d13": "direct-0-05-13",
+            "d14": "direct-0-05-14",
+            "d15": "direct-0-05-15"
+          },
+          "id": "scale-alpha-06",
+          "log": {
+            "event": "evt-05",
+            "event_id": "eid-0-05"
+          },
+          "m": {
+            "objA": {
+              "idx": 5,
+              "set": 0,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 5,
+              "set": 0,
+              "side": "B"
+            },
+            "tag": "tag-0-05"
+          },
+          "s": {
+            "n1": "n1-0-05",
+            "n3": "n3-0-05"
+          },
+          "user": {
+            "name": "user-0-05"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-0-06",
+            "c2": "c2-0-06",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-cn",
+            "region": "region-06"
+          },
+          "direct": {
+            "d00": "direct-0-06-00",
+            "d01": "direct-0-06-01",
+            "d02": "direct-0-06-02",
+            "d03": "direct-0-06-03",
+            "d04": "direct-0-06-04",
+            "d05": "direct-0-06-05",
+            "d06": "direct-0-06-06",
+            "d07": "direct-0-06-07",
+            "d08": "direct-0-06-08",
+            "d09": "direct-0-06-09",
+            "d10": "direct-0-06-10",
+            "d11": "direct-0-06-11",
+            "d12": "direct-0-06-12",
+            "d13": "direct-0-06-13",
+            "d14": "direct-0-06-14",
+            "d15": "direct-0-06-15"
+          },
+          "id": "scale-alpha-07",
+          "log": {
+            "event": "evt-06",
+            "event_id": "eid-0-06"
+          },
+          "m": {
+            "objA": {
+              "idx": 6,
+              "set": 0,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 6,
+              "set": 0,
+              "side": "B"
+            },
+            "tag": "tag-0-06"
+          },
+          "s": {
+            "n1": "n1-0-06",
+            "n2": "n2-0-06",
+            "n3": "n3-0-06"
+          },
+          "user": {
+            "name": "user-0-06"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-0-07",
+            "c2": "c2-0-07",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-cn",
+            "region": "region-07"
+          },
+          "direct": {
+            "d00": "direct-0-07-00",
+            "d01": "direct-0-07-01",
+            "d02": "direct-0-07-02",
+            "d03": "direct-0-07-03",
+            "d04": "direct-0-07-04",
+            "d05": "direct-0-07-05",
+            "d06": "direct-0-07-06",
+            "d07": "direct-0-07-07",
+            "d08": "direct-0-07-08",
+            "d09": "direct-0-07-09",
+            "d10": "direct-0-07-10",
+            "d11": "direct-0-07-11",
+            "d12": "direct-0-07-12",
+            "d13": "direct-0-07-13",
+            "d14": "direct-0-07-14",
+            "d15": "direct-0-07-15"
+          },
+          "id": "scale-alpha-08",
+          "log": {
+            "event": "evt-07",
+            "event_id": "eid-0-07"
+          },
+          "m": {
+            "objA": {
+              "idx": 7,
+              "set": 0,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 7,
+              "set": 0,
+              "side": "B"
+            },
+            "tag": "tag-0-07"
+          },
+          "s": {
+            "n1": "n1-0-07",
+            "n2": "n2-0-07",
+            "n3": "n3-0-07"
+          },
+          "user": {
+            "name": "user-0-07"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-0-08",
+            "c2": "c2-0-08",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-cn",
+            "region": "region-08"
+          },
+          "direct": {
+            "d00": "direct-0-08-00",
+            "d01": "direct-0-08-01",
+            "d02": "direct-0-08-02",
+            "d03": "direct-0-08-03",
+            "d04": "direct-0-08-04",
+            "d05": "direct-0-08-05",
+            "d06": "direct-0-08-06",
+            "d07": "direct-0-08-07",
+            "d08": "direct-0-08-08",
+            "d09": "direct-0-08-09",
+            "d10": "direct-0-08-10",
+            "d11": "direct-0-08-11",
+            "d12": "direct-0-08-12",
+            "d13": "direct-0-08-13",
+            "d14": "direct-0-08-14",
+            "d15": "direct-0-08-15"
+          },
+          "id": "scale-alpha-09",
+          "log": {
+            "event": "evt-08",
+            "event_id": "eid-0-08"
+          },
+          "m": {
+            "objA": {
+              "idx": 8,
+              "set": 0,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 8,
+              "set": 0,
+              "side": "B"
+            },
+            "tag": "tag-0-08"
+          },
+          "s": {
+            "n1": "n1-0-08",
+            "n2": "n2-0-08",
+            "n3": "n3-0-08"
+          },
+          "user": {
+            "name": "user-0-08"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-0-09",
+            "c2": "c2-0-09",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-cn",
+            "region": "region-09"
+          },
+          "direct": {
+            "d00": "direct-0-09-00",
+            "d01": "direct-0-09-01",
+            "d02": "direct-0-09-02",
+            "d03": "direct-0-09-03",
+            "d04": "direct-0-09-04",
+            "d05": "direct-0-09-05",
+            "d06": "direct-0-09-06",
+            "d07": "direct-0-09-07",
+            "d08": "direct-0-09-08",
+            "d09": "direct-0-09-09",
+            "d10": "direct-0-09-10",
+            "d11": "direct-0-09-11",
+            "d12": "direct-0-09-12",
+            "d13": "direct-0-09-13",
+            "d14": "direct-0-09-14",
+            "d15": "direct-0-09-15"
+          },
+          "id": "scale-alpha-10",
+          "log": {
+            "event": "evt-09",
+            "event_id": "eid-0-09"
+          },
+          "m": {
+            "objA": {
+              "idx": 9,
+              "set": 0,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 9,
+              "set": 0,
+              "side": "B"
+            },
+            "tag": "tag-0-09"
+          },
+          "s": {
+            "n1": "n1-0-09",
+            "n2": "n2-0-09",
+            "n3": "n3-0-09"
+          },
+          "user": {
+            "name": "user-0-09"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-0-10",
+            "c2": "c2-0-10",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-cn",
+            "region": "region-10"
+          },
+          "direct": {
+            "d00": "direct-0-10-00",
+            "d01": "direct-0-10-01",
+            "d02": "direct-0-10-02",
+            "d03": "direct-0-10-03",
+            "d04": "direct-0-10-04",
+            "d05": "direct-0-10-05",
+            "d06": "direct-0-10-06",
+            "d07": "direct-0-10-07",
+            "d08": "direct-0-10-08",
+            "d09": "direct-0-10-09",
+            "d10": "direct-0-10-10",
+            "d11": "direct-0-10-11",
+            "d12": "direct-0-10-12",
+            "d13": "direct-0-10-13",
+            "d14": "direct-0-10-14",
+            "d15": "direct-0-10-15"
+          },
+          "id": "scale-alpha-11",
+          "log": {
+            "event": "evt-10",
+            "event_id": "eid-0-10"
+          },
+          "m": {
+            "objA": {
+              "idx": 10,
+              "set": 0,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 10,
+              "set": 0,
+              "side": "B"
+            },
+            "tag": "tag-0-10"
+          },
+          "s": {
+            "n1": "n1-0-10",
+            "n3": "n3-0-10"
+          },
+          "user": {
+            "name": "user-0-10"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-0-11",
+            "c2": "c2-0-11",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-cn",
+            "region": "region-11"
+          },
+          "direct": {
+            "d00": "direct-0-11-00",
+            "d01": "direct-0-11-01",
+            "d02": "direct-0-11-02",
+            "d03": "direct-0-11-03",
+            "d04": "direct-0-11-04",
+            "d05": "direct-0-11-05",
+            "d06": "direct-0-11-06",
+            "d07": "direct-0-11-07",
+            "d08": "direct-0-11-08",
+            "d09": "direct-0-11-09",
+            "d10": "direct-0-11-10",
+            "d11": "direct-0-11-11",
+            "d12": "direct-0-11-12",
+            "d13": "direct-0-11-13",
+            "d14": "direct-0-11-14",
+            "d15": "direct-0-11-15"
+          },
+          "id": "scale-alpha-12",
+          "log": {
+            "event": "evt-11",
+            "event_id": "eid-0-11"
+          },
+          "m": {
+            "objA": {
+              "idx": 11,
+              "set": 0,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 11,
+              "set": 0,
+              "side": "B"
+            },
+            "tag": "tag-0-11"
+          },
+          "s": {
+            "n1": "n1-0-11",
+            "n2": "n2-0-11",
+            "n3": "n3-0-11"
+          },
+          "user": {
+            "name": "user-0-11"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scale-beta",
+      "records": [
+        {
+          "c": {
+            "c1": "c1-1-00",
+            "c2": "c2-1-00",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-eu",
+            "region": "region-00"
+          },
+          "direct": {
+            "d00": "direct-1-00-00",
+            "d01": "direct-1-00-01",
+            "d02": "direct-1-00-02",
+            "d03": "direct-1-00-03",
+            "d04": "direct-1-00-04",
+            "d05": "direct-1-00-05",
+            "d06": "direct-1-00-06",
+            "d07": "direct-1-00-07",
+            "d08": "direct-1-00-08",
+            "d09": "direct-1-00-09",
+            "d10": "direct-1-00-10",
+            "d11": "direct-1-00-11",
+            "d12": "direct-1-00-12",
+            "d13": "direct-1-00-13",
+            "d14": "direct-1-00-14",
+            "d15": "direct-1-00-15"
+          },
+          "id": "scale-beta-01",
+          "log": {
+            "event": "evt-00",
+            "event_id": "eid-1-00"
+          },
+          "m": {
+            "objA": {
+              "idx": 0,
+              "set": 1,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 0,
+              "set": 1,
+              "side": "B"
+            },
+            "tag": "tag-1-00"
+          },
+          "s": {
+            "n1": "n1-1-00",
+            "n3": "n3-1-00"
+          },
+          "user": {
+            "name": "user-1-00"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-1-01",
+            "c2": "c2-1-01",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-eu",
+            "region": "region-01"
+          },
+          "direct": {
+            "d00": "direct-1-01-00",
+            "d01": "direct-1-01-01",
+            "d02": "direct-1-01-02",
+            "d03": "direct-1-01-03",
+            "d04": "direct-1-01-04",
+            "d05": "direct-1-01-05",
+            "d06": "direct-1-01-06",
+            "d07": "direct-1-01-07",
+            "d08": "direct-1-01-08",
+            "d09": "direct-1-01-09",
+            "d10": "direct-1-01-10",
+            "d11": "direct-1-01-11",
+            "d12": "direct-1-01-12",
+            "d13": "direct-1-01-13",
+            "d14": "direct-1-01-14",
+            "d15": "direct-1-01-15"
+          },
+          "id": "scale-beta-02",
+          "log": {
+            "event": "evt-01",
+            "event_id": "eid-1-01"
+          },
+          "m": {
+            "objA": {
+              "idx": 1,
+              "set": 1,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 1,
+              "set": 1,
+              "side": "B"
+            },
+            "tag": "tag-1-01"
+          },
+          "s": {
+            "n1": "n1-1-01",
+            "n2": "n2-1-01",
+            "n3": "n3-1-01"
+          },
+          "user": {
+            "name": "user-1-01"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-1-02",
+            "c2": "c2-1-02",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-eu",
+            "region": "region-02"
+          },
+          "direct": {
+            "d00": "direct-1-02-00",
+            "d01": "direct-1-02-01",
+            "d02": "direct-1-02-02",
+            "d03": "direct-1-02-03",
+            "d04": "direct-1-02-04",
+            "d05": "direct-1-02-05",
+            "d06": "direct-1-02-06",
+            "d07": "direct-1-02-07",
+            "d08": "direct-1-02-08",
+            "d09": "direct-1-02-09",
+            "d10": "direct-1-02-10",
+            "d11": "direct-1-02-11",
+            "d12": "direct-1-02-12",
+            "d13": "direct-1-02-13",
+            "d14": "direct-1-02-14",
+            "d15": "direct-1-02-15"
+          },
+          "id": "scale-beta-03",
+          "log": {
+            "event": "evt-02",
+            "event_id": "eid-1-02"
+          },
+          "m": {
+            "objA": {
+              "idx": 2,
+              "set": 1,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 2,
+              "set": 1,
+              "side": "B"
+            },
+            "tag": "tag-1-02"
+          },
+          "s": {
+            "n1": "n1-1-02",
+            "n2": "n2-1-02",
+            "n3": "n3-1-02"
+          },
+          "user": {
+            "name": "user-1-02"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-1-03",
+            "c2": "c2-1-03",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-eu",
+            "region": "region-03"
+          },
+          "direct": {
+            "d00": "direct-1-03-00",
+            "d01": "direct-1-03-01",
+            "d02": "direct-1-03-02",
+            "d03": "direct-1-03-03",
+            "d04": "direct-1-03-04",
+            "d05": "direct-1-03-05",
+            "d06": "direct-1-03-06",
+            "d07": "direct-1-03-07",
+            "d08": "direct-1-03-08",
+            "d09": "direct-1-03-09",
+            "d10": "direct-1-03-10",
+            "d11": "direct-1-03-11",
+            "d12": "direct-1-03-12",
+            "d13": "direct-1-03-13",
+            "d14": "direct-1-03-14",
+            "d15": "direct-1-03-15"
+          },
+          "id": "scale-beta-04",
+          "log": {
+            "event": "evt-03",
+            "event_id": "eid-1-03"
+          },
+          "m": {
+            "objA": {
+              "idx": 3,
+              "set": 1,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 3,
+              "set": 1,
+              "side": "B"
+            },
+            "tag": "tag-1-03"
+          },
+          "s": {
+            "n1": "n1-1-03",
+            "n2": "n2-1-03",
+            "n3": "n3-1-03"
+          },
+          "user": {
+            "name": "user-1-03"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-1-04",
+            "c2": "c2-1-04",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-eu",
+            "region": "region-04"
+          },
+          "direct": {
+            "d00": "direct-1-04-00",
+            "d01": "direct-1-04-01",
+            "d02": "direct-1-04-02",
+            "d03": "direct-1-04-03",
+            "d04": "direct-1-04-04",
+            "d05": "direct-1-04-05",
+            "d06": "direct-1-04-06",
+            "d07": "direct-1-04-07",
+            "d08": "direct-1-04-08",
+            "d09": "direct-1-04-09",
+            "d10": "direct-1-04-10",
+            "d11": "direct-1-04-11",
+            "d12": "direct-1-04-12",
+            "d13": "direct-1-04-13",
+            "d14": "direct-1-04-14",
+            "d15": "direct-1-04-15"
+          },
+          "id": "scale-beta-05",
+          "log": {
+            "event": "evt-04",
+            "event_id": "eid-1-04"
+          },
+          "m": {
+            "objA": {
+              "idx": 4,
+              "set": 1,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 4,
+              "set": 1,
+              "side": "B"
+            },
+            "tag": "tag-1-04"
+          },
+          "s": {
+            "n1": "n1-1-04",
+            "n2": "n2-1-04",
+            "n3": "n3-1-04"
+          },
+          "user": {
+            "name": "user-1-04"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-1-05",
+            "c2": "c2-1-05",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-eu",
+            "region": "region-05"
+          },
+          "direct": {
+            "d00": "direct-1-05-00",
+            "d01": "direct-1-05-01",
+            "d02": "direct-1-05-02",
+            "d03": "direct-1-05-03",
+            "d04": "direct-1-05-04",
+            "d05": "direct-1-05-05",
+            "d06": "direct-1-05-06",
+            "d07": "direct-1-05-07",
+            "d08": "direct-1-05-08",
+            "d09": "direct-1-05-09",
+            "d10": "direct-1-05-10",
+            "d11": "direct-1-05-11",
+            "d12": "direct-1-05-12",
+            "d13": "direct-1-05-13",
+            "d14": "direct-1-05-14",
+            "d15": "direct-1-05-15"
+          },
+          "id": "scale-beta-06",
+          "log": {
+            "event": "evt-05",
+            "event_id": "eid-1-05"
+          },
+          "m": {
+            "objA": {
+              "idx": 5,
+              "set": 1,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 5,
+              "set": 1,
+              "side": "B"
+            },
+            "tag": "tag-1-05"
+          },
+          "s": {
+            "n1": "n1-1-05",
+            "n3": "n3-1-05"
+          },
+          "user": {
+            "name": "user-1-05"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-1-06",
+            "c2": "c2-1-06",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-eu",
+            "region": "region-06"
+          },
+          "direct": {
+            "d00": "direct-1-06-00",
+            "d01": "direct-1-06-01",
+            "d02": "direct-1-06-02",
+            "d03": "direct-1-06-03",
+            "d04": "direct-1-06-04",
+            "d05": "direct-1-06-05",
+            "d06": "direct-1-06-06",
+            "d07": "direct-1-06-07",
+            "d08": "direct-1-06-08",
+            "d09": "direct-1-06-09",
+            "d10": "direct-1-06-10",
+            "d11": "direct-1-06-11",
+            "d12": "direct-1-06-12",
+            "d13": "direct-1-06-13",
+            "d14": "direct-1-06-14",
+            "d15": "direct-1-06-15"
+          },
+          "id": "scale-beta-07",
+          "log": {
+            "event": "evt-06",
+            "event_id": "eid-1-06"
+          },
+          "m": {
+            "objA": {
+              "idx": 6,
+              "set": 1,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 6,
+              "set": 1,
+              "side": "B"
+            },
+            "tag": "tag-1-06"
+          },
+          "s": {
+            "n1": "n1-1-06",
+            "n2": "n2-1-06",
+            "n3": "n3-1-06"
+          },
+          "user": {
+            "name": "user-1-06"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-1-07",
+            "c2": "c2-1-07",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-eu",
+            "region": "region-07"
+          },
+          "direct": {
+            "d00": "direct-1-07-00",
+            "d01": "direct-1-07-01",
+            "d02": "direct-1-07-02",
+            "d03": "direct-1-07-03",
+            "d04": "direct-1-07-04",
+            "d05": "direct-1-07-05",
+            "d06": "direct-1-07-06",
+            "d07": "direct-1-07-07",
+            "d08": "direct-1-07-08",
+            "d09": "direct-1-07-09",
+            "d10": "direct-1-07-10",
+            "d11": "direct-1-07-11",
+            "d12": "direct-1-07-12",
+            "d13": "direct-1-07-13",
+            "d14": "direct-1-07-14",
+            "d15": "direct-1-07-15"
+          },
+          "id": "scale-beta-08",
+          "log": {
+            "event": "evt-07",
+            "event_id": "eid-1-07"
+          },
+          "m": {
+            "objA": {
+              "idx": 7,
+              "set": 1,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 7,
+              "set": 1,
+              "side": "B"
+            },
+            "tag": "tag-1-07"
+          },
+          "s": {
+            "n1": "n1-1-07",
+            "n2": "n2-1-07",
+            "n3": "n3-1-07"
+          },
+          "user": {
+            "name": "user-1-07"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-1-08",
+            "c2": "c2-1-08",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-eu",
+            "region": "region-08"
+          },
+          "direct": {
+            "d00": "direct-1-08-00",
+            "d01": "direct-1-08-01",
+            "d02": "direct-1-08-02",
+            "d03": "direct-1-08-03",
+            "d04": "direct-1-08-04",
+            "d05": "direct-1-08-05",
+            "d06": "direct-1-08-06",
+            "d07": "direct-1-08-07",
+            "d08": "direct-1-08-08",
+            "d09": "direct-1-08-09",
+            "d10": "direct-1-08-10",
+            "d11": "direct-1-08-11",
+            "d12": "direct-1-08-12",
+            "d13": "direct-1-08-13",
+            "d14": "direct-1-08-14",
+            "d15": "direct-1-08-15"
+          },
+          "id": "scale-beta-09",
+          "log": {
+            "event": "evt-08",
+            "event_id": "eid-1-08"
+          },
+          "m": {
+            "objA": {
+              "idx": 8,
+              "set": 1,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 8,
+              "set": 1,
+              "side": "B"
+            },
+            "tag": "tag-1-08"
+          },
+          "s": {
+            "n1": "n1-1-08",
+            "n2": "n2-1-08",
+            "n3": "n3-1-08"
+          },
+          "user": {
+            "name": "user-1-08"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-1-09",
+            "c2": "c2-1-09",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-eu",
+            "region": "region-09"
+          },
+          "direct": {
+            "d00": "direct-1-09-00",
+            "d01": "direct-1-09-01",
+            "d02": "direct-1-09-02",
+            "d03": "direct-1-09-03",
+            "d04": "direct-1-09-04",
+            "d05": "direct-1-09-05",
+            "d06": "direct-1-09-06",
+            "d07": "direct-1-09-07",
+            "d08": "direct-1-09-08",
+            "d09": "direct-1-09-09",
+            "d10": "direct-1-09-10",
+            "d11": "direct-1-09-11",
+            "d12": "direct-1-09-12",
+            "d13": "direct-1-09-13",
+            "d14": "direct-1-09-14",
+            "d15": "direct-1-09-15"
+          },
+          "id": "scale-beta-10",
+          "log": {
+            "event": "evt-09",
+            "event_id": "eid-1-09"
+          },
+          "m": {
+            "objA": {
+              "idx": 9,
+              "set": 1,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 9,
+              "set": 1,
+              "side": "B"
+            },
+            "tag": "tag-1-09"
+          },
+          "s": {
+            "n1": "n1-1-09",
+            "n2": "n2-1-09",
+            "n3": "n3-1-09"
+          },
+          "user": {
+            "name": "user-1-09"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-1-10",
+            "c2": "c2-1-10",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-eu",
+            "region": "region-10"
+          },
+          "direct": {
+            "d00": "direct-1-10-00",
+            "d01": "direct-1-10-01",
+            "d02": "direct-1-10-02",
+            "d03": "direct-1-10-03",
+            "d04": "direct-1-10-04",
+            "d05": "direct-1-10-05",
+            "d06": "direct-1-10-06",
+            "d07": "direct-1-10-07",
+            "d08": "direct-1-10-08",
+            "d09": "direct-1-10-09",
+            "d10": "direct-1-10-10",
+            "d11": "direct-1-10-11",
+            "d12": "direct-1-10-12",
+            "d13": "direct-1-10-13",
+            "d14": "direct-1-10-14",
+            "d15": "direct-1-10-15"
+          },
+          "id": "scale-beta-11",
+          "log": {
+            "event": "evt-10",
+            "event_id": "eid-1-10"
+          },
+          "m": {
+            "objA": {
+              "idx": 10,
+              "set": 1,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 10,
+              "set": 1,
+              "side": "B"
+            },
+            "tag": "tag-1-10"
+          },
+          "s": {
+            "n1": "n1-1-10",
+            "n3": "n3-1-10"
+          },
+          "user": {
+            "name": "user-1-10"
+          }
+        },
+        {
+          "c": {
+            "c1": "c1-1-11",
+            "c2": "c2-1-11",
+            "has": true
+          },
+          "deploy": {
+            "env": "prod-eu",
+            "region": "region-11"
+          },
+          "direct": {
+            "d00": "direct-1-11-00",
+            "d01": "direct-1-11-01",
+            "d02": "direct-1-11-02",
+            "d03": "direct-1-11-03",
+            "d04": "direct-1-11-04",
+            "d05": "direct-1-11-05",
+            "d06": "direct-1-11-06",
+            "d07": "direct-1-11-07",
+            "d08": "direct-1-11-08",
+            "d09": "direct-1-11-09",
+            "d10": "direct-1-11-10",
+            "d11": "direct-1-11-11",
+            "d12": "direct-1-11-12",
+            "d13": "direct-1-11-13",
+            "d14": "direct-1-11-14",
+            "d15": "direct-1-11-15"
+          },
+          "id": "scale-beta-12",
+          "log": {
+            "event": "evt-11",
+            "event_id": "eid-1-11"
+          },
+          "m": {
+            "objA": {
+              "idx": 11,
+              "set": 1,
+              "side": "A"
+            },
+            "objB": {
+              "idx": 11,
+              "set": 1,
+              "side": "B"
+            },
+            "tag": "tag-1-11"
+          },
+          "s": {
+            "n1": "n1-1-11",
+            "n2": "n2-1-11",
+            "n3": "n3-1-11"
+          },
+          "user": {
+            "name": "user-1-11"
+          }
+        }
+      ]
+    }
+  ]
+}

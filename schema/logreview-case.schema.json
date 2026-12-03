@@ -1,0 +1,201 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/feedback/task-45152/schema/logreview-case.schema.json",
+  "title": "Log egress contract review case (public synthetic schema)",
+  "description": "Finite versioned log-egress contract syntax consumed by the offline Go reviewer. A case bundles two synthetic configuration sets, declared legal enablement combinations, one or more contract versions, shared intermediate definitions and release bindings. The compact task/sample.json seed shape (contract/flags/allowed/alteration) is accepted as a read-only adapter input.",
+  "type": "object",
+  "required": ["schema", "name", "flags", "contracts", "config_sets"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": { "const": "logreview.case/v1" },
+    "name": { "type": "string", "minLength": 1 },
+    "description": { "type": "string" },
+    "flags": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[A-Za-z_][A-Za-z0-9_.-]*$" },
+      "uniqueItems": true
+    },
+    "allowed": {
+      "type": "array",
+      "description": "Declared legal enablement combinations. Flags omitted from a combo default to false.",
+      "items": {
+        "type": "object",
+        "additionalProperties": { "type": "boolean" }
+      }
+    },
+    "all_combinations": { "type": "boolean", "default": false },
+    "contract_order": {
+      "type": "array",
+      "items": { "type": "string" },
+      "uniqueItems": true,
+      "description": "Deterministic contract iteration/comparison order; keys of contracts."
+    },
+    "contracts": {
+      "type": "object",
+      "description": "Versioned contracts keyed by stable version key (e.g. v1, v2).",
+      "minProperties": 1,
+      "additionalProperties": { "$ref": "#/$defs/contract" }
+    },
+    "defs": {
+      "type": "object",
+      "description": "Shared intermediate mapping definitions, shareable across contract versions.",
+      "additionalProperties": { "$ref": "#/$defs/def" }
+    },
+    "alterations": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/alteration" }
+    },
+    "releases": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/release" }
+    },
+    "config_sets": {
+      "type": "array",
+      "description": "Two deterministic synthetic configuration sets.",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/configSet" }
+    }
+  },
+  "oneOf": [
+    { "required": ["allowed"] },
+    { "properties": { "all_combinations": { "const": true } }, "required": ["all_combinations"] }
+  ],
+  "$defs": {
+    "tier": {
+      "type": "string",
+      "enum": ["ephemeral", "hot", "warm", "cold", "archive"],
+      "description": "Retention layers ordered by retention reach: ephemeral < hot < warm < cold < archive."
+    },
+    "path": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9_*-]+(\\.[A-Za-z0-9_*-]+)*$"
+    },
+    "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "condition": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "all": { "type": "array", "items": { "$ref": "#/$defs/term" } },
+        "any": { "type": "array", "items": { "$ref": "#/$defs/term" } },
+        "not": { "$ref": "#/$defs/condition" }
+      }
+    },
+    "term": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "flag": { "type": "string" },
+        "path": { "$ref": "#/$defs/path" },
+        "op": { "type": "string", "enum": ["", "eq", "ne", "true", "false", "exists", "missing"] },
+        "value": {}
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "path": { "$ref": "#/$defs/path" },
+        "retention": { "$ref": "#/$defs/tier" },
+        "feed": { "type": "string", "description": "External evidence channel absent from the offline bundle." },
+        "as": { "type": "string" }
+      },
+      "anyOf": [ { "required": ["path"] }, { "required": ["feed"] } ]
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "output"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "use_def": { "type": "string", "description": "Reference to a defs entry; output is the object root." },
+        "output": { "$ref": "#/$defs/path" },
+        "required": { "type": "boolean" },
+        "protected": { "type": "boolean" },
+        "retention": { "$ref": "#/$defs/tier" },
+        "max_retention": { "$ref": "#/$defs/tier" },
+        "default": { "description": "JSON default used when no source resolves." },
+        "when": { "$ref": "#/$defs/condition" },
+        "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
+        "merge": { "type": "string", "enum": ["", "deep", "first", "replace"] },
+        "introduced_in": { "type": "string" },
+        "deprecated_at": { "$ref": "#/$defs/date" },
+        "note": { "type": "string" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "protected": { "const": true } }, "required": ["protected"] },
+          "then": { "required": ["retention", "max_retention"] }
+        }
+      ]
+    },
+    "contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "entries"],
+      "properties": {
+        "version": { "type": "string", "minLength": 1 },
+        "released_at": { "$ref": "#/$defs/date" },
+        "deprecated_at": { "$ref": "#/$defs/date" },
+        "entries": { "type": "array", "items": { "$ref": "#/$defs/entry" } },
+        "def_lifecycle": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["deprecated_at"],
+            "properties": {
+              "deprecated_at": { "$ref": "#/$defs/date" },
+              "note": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "def": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "fields"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "description": { "type": "string" },
+        "deprecated_at": { "$ref": "#/$defs/date" },
+        "replaces": { "type": "string" },
+        "merge": { "type": "string", "enum": ["", "deep", "first", "replace"] },
+        "fields": { "type": "array", "items": { "$ref": "#/$defs/entry" } }
+      }
+    },
+    "alteration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["definition", "replaces"],
+      "properties": {
+        "definition": { "type": "string" },
+        "replaces": { "type": "string" }
+      }
+    },
+    "release": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "contract"],
+      "properties": {
+        "id": { "type": "string" },
+        "contract": { "type": "string", "description": "Key into contracts." },
+        "released_at": { "$ref": "#/$defs/date" }
+      }
+    },
+    "configSet": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "records"],
+      "properties": {
+        "id": { "type": "string" },
+        "records": {
+          "type": "array",
+          "items": { "type": "object" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "logreview.case/v1",
+  "name": "violation-proved-counterexamples",
+  "description": "A required conditional token is projected only when f_extra=true yet f_extra=false is a legal combo (guard counterexamples), and two records lack the token even under the active combo (path counterexamples). A protected SSN is declared at archive while its designated cap is cold. Both are provable violations with deterministic witnesses.",
+  "flags": ["f_extra"],
+  "allowed": [
+    { "f_extra": true },
+    { "f_extra": false }
+  ],
+  "contract_order": ["v1"],
+  "contracts": {
+    "v1": {
+      "version": "1.0.0",
+      "released_at": "2026-01-15",
+      "entries": [
+        {
+          "id": "crit-token",
+          "output": "crit.token",
+          "required": true,
+          "retention": "hot",
+          "when": { "all": [ { "flag": "f_extra", "op": "true" } ] },
+          "sources": [ { "path": "crit.token" } ]
+        },
+        {
+          "id": "ssn-bad-tier",
+          "output": "pii.ssn",
+          "protected": true,
+          "retention": "archive",
+          "max_retention": "cold",
+          "sources": [ { "path": "pii.ssn", "retention": "cold" } ]
+        },
+        {
+          "id": "ok-field",
+          "output": "ok",
+          "required": true,
+          "retention": "hot",
+          "sources": [ { "path": "ok.value" } ]
+        }
+      ]
+    }
+  },
+  "config_sets": [
+    {
+      "id": "set-alpha",
+      "records": [
+        { "id": "v-alpha-01", "crit": { "token": "tok-a1" }, "pii": { "ssn": "123-45-6789" }, "ok": { "value": "ok-a1" } },
+        { "id": "v-alpha-02", "pii": { "ssn": "999-00-1111" }, "ok": { "value": "ok-a2" } }
+      ]
+    },
+    {
+      "id": "set-beta",
+      "records": [
+        { "id": "v-beta-01", "crit": { "token": "tok-b1" }, "pii": { "ssn": "111-22-3333" }, "ok": { "value": "ok-b1" } },
+        { "id": "v-beta-02", "ok": { "value": "ok-b2" } }
+      ]
+    }
+  ]
+}

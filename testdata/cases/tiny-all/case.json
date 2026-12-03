@@ -1,0 +1,52 @@
+{
+  "schema": "logreview.case/v1",
+  "name": "tiny-all-combinations",
+  "description": "Small case with all 2^2=4 legal combinations independently expanded by the brute-force path; exercises rename, a defaulted nested field and a flag-conditioned projection.",
+  "flags": ["a", "b"],
+  "all_combinations": true,
+  "contract_order": ["v1"],
+  "contracts": {
+    "v1": {
+      "version": "1.0.0",
+      "released_at": "2026-01-15",
+      "entries": [
+        {
+          "id": "rename-x",
+          "output": "x",
+          "required": true,
+          "retention": "hot",
+          "sources": [ { "path": "src.x" } ]
+        },
+        {
+          "id": "nested-d",
+          "output": "nested.d",
+          "required": true,
+          "retention": "warm",
+          "default": 7,
+          "sources": [ { "path": "nested.d" } ]
+        },
+        {
+          "id": "cond-y",
+          "output": "y",
+          "retention": "hot",
+          "when": { "all": [ { "flag": "a", "op": "true" } ] },
+          "sources": [ { "path": "y" } ]
+        }
+      ]
+    }
+  },
+  "config_sets": [
+    {
+      "id": "set-tiny-alpha",
+      "records": [
+        { "id": "tiny-a1", "src": { "x": "xa1" }, "nested": { "d": 1 }, "y": "ya1" }
+      ]
+    },
+    {
+      "id": "set-tiny-beta",
+      "records": [
+        { "id": "tiny-b1", "src": { "x": "xb1" }, "y": "yb1" }
+      ]
+    }
+  ]
+}

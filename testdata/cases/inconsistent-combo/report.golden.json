@@ -1,0 +1,47 @@
+{
+  "tool": "logreview",
+  "schema": "logreview.report/v1",
+  "case_name": "inconsistent-combo-and-condition",
+  "verdict": "rule_inconsistent",
+  "rule_errors": [
+    {
+      "code": "UNKNOWN_FLAG_IN_COMBO",
+      "message": "combination 2 references undeclared flag \"f_ghost\"",
+      "ref": "allowed[2].f_ghost"
+    },
+    {
+      "code": "DUPLICATE_COMBO",
+      "message": "combination 3 duplicates normalized combination 0 (f1=true,f2=false)",
+      "ref": "allowed[3]"
+    },
+    {
+      "code": "UNKNOWN_FLAG_IN_CONDITION",
+      "message": "condition references undeclared flag \"f_typo\"",
+      "ref": "contracts.v1.entries[0].when.all[0].flag"
+    }
+  ],
+  "summary": {
+    "contracts": 1,
+    "flags": 2,
+    "legal_combinations": 0,
+    "config_sets": 2,
+    "config_records": 0,
+    "claims": 0,
+    "required_checks": 0,
+    "protected_checks": 0,
+    "hold_checks": 0,
+    "violation_checks": 0,
+    "unknown_checks": 0,
+    "counterexample_total": 0
+  },
+  "checks": [],
+  "proof": {
+    "mode": "none",
+    "legal_combinations": 0,
+    "config_records": 2,
+    "claims": 0,
+    "naive_claim_evaluations": 0,
+    "naive_steps": 0
+  },
+  "canonical_hash": "38bfb61c07a5bdb77c111957fb773a80ea1748df3b6baef786ec2031d000959e"
+}

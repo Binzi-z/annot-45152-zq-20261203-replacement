@@ -1,0 +1,423 @@
+{
+  "tool": "logreview",
+  "schema": "logreview.report/v1",
+  "case_name": "scale-shared-representation",
+  "verdict": "compliant",
+  "summary": {
+    "contracts": 1,
+    "flags": 5,
+    "legal_combinations": 16,
+    "config_sets": 2,
+    "config_records": 24,
+    "claims": 28,
+    "required_checks": 24,
+    "protected_checks": 0,
+    "hold_checks": 24,
+    "violation_checks": 0,
+    "unknown_checks": 0,
+    "counterexample_total": 0
+  },
+  "checks": [
+    {
+      "id": "required:v1/direct-00/out.d00",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "direct-00",
+      "output": "out.d00",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/direct-00/out.d00",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/direct-01/out.d01",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "direct-01",
+      "output": "out.d01",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/direct-01/out.d01",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/direct-02/out.d02",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "direct-02",
+      "output": "out.d02",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/direct-02/out.d02",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/direct-03/out.d03",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "direct-03",
+      "output": "out.d03",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/direct-03/out.d03",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/direct-04/out.d04",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "direct-04",
+      "output": "out.d04",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/direct-04/out.d04",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/direct-05/out.d05",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "direct-05",
+      "output": "out.d05",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/direct-05/out.d05",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/direct-06/out.d06",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "direct-06",
+      "output": "out.d06",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/direct-06/out.d06",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/direct-07/out.d07",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "direct-07",
+      "output": "out.d07",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/direct-07/out.d07",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/direct-08/out.d08",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "direct-08",
+      "output": "out.d08",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/direct-08/out.d08",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/direct-09/out.d09",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "direct-09",
+      "output": "out.d09",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/direct-09/out.d09",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/direct-10/out.d10",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "direct-10",
+      "output": "out.d10",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/direct-10/out.d10",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/direct-11/out.d11",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "direct-11",
+      "output": "out.d11",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/direct-11/out.d11",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/direct-12/out.d12",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "direct-12",
+      "output": "out.d12",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/direct-12/out.d12",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/direct-13/out.d13",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "direct-13",
+      "output": "out.d13",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/direct-13/out.d13",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/direct-14/out.d14",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "direct-14",
+      "output": "out.d14",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/direct-14/out.d14",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/direct-15/out.d15",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "direct-15",
+      "output": "out.d15",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/direct-15/out.d15",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/grp-nest-a/nest-a.n1",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "grp-nest-a",
+      "output": "nest-a.n1",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/grp-nest-a/nest-a.n1",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/grp-nest-a/nest-a.n2",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "grp-nest-a",
+      "output": "nest-a.n2",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/grp-nest-a/nest-a.n2",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/grp-nest-a/nest-a.n3",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "grp-nest-a",
+      "output": "nest-a.n3",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/grp-nest-a/nest-a.n3",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/grp-nest-b/nest-b.n1",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "grp-nest-b",
+      "output": "nest-b.n1",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/grp-nest-b/nest-b.n1",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/grp-nest-b/nest-b.n2",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "grp-nest-b",
+      "output": "nest-b.n2",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/grp-nest-b/nest-b.n2",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/grp-nest-b/nest-b.n3",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "grp-nest-b",
+      "output": "nest-b.n3",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/grp-nest-b/nest-b.n3",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/grp-merge-a/merge-a.tag",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "grp-merge-a",
+      "output": "merge-a.tag",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/grp-merge-a/merge-a.tag",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    },
+    {
+      "id": "required:v1/grp-merge-b/merge-b.tag",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "grp-merge-b",
+      "output": "merge-b.tag",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "node_key": "check:required:v1/grp-merge-b/merge-b.tag",
+      "evidence": {
+        "required": true,
+        "evaluations": 384,
+        "present": 384
+      }
+    }
+  ],
+  "proof": {
+    "mode": "shared",
+    "auto_selected": true,
+    "legal_combinations": 16,
+    "config_records": 24,
+    "claims": 28,
+    "naive_claim_evaluations": 10752,
+    "naive_steps": 15744,
+    "graph_nodes": 15194,
+    "memo_hits": 22464,
+    "crosscheck": {
+      "mode": "brute",
+      "agree": true,
+      "compared_checks": 24
+    }
+  },
+  "canonical_hash": "fc5a3c0c5445f17100a2ca59f85926c5a400728ca85e29a7a499620722087dd4"
+}

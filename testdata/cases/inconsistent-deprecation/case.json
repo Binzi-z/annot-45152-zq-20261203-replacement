@@ -1,0 +1,71 @@
+{
+  "schema": "logreview.case/v1",
+  "name": "inconsistent-deprecation-regression",
+  "description": "Two versions share def common-base. v1 announces deprecation at 2028-01-01; the later-released v2 moves it earlier to 2027-01-01. This violates the monotonic-deprecation rule and must classify the case as rule_inconsistent rather than reviewing it.",
+  "flags": ["f1"],
+  "allowed": [ { "f1": true } ],
+  "contract_order": ["v1", "v2"],
+  "releases": [
+    { "id": "rel-old", "contract": "v1", "released_at": "2026-02-01" },
+    { "id": "rel-new", "contract": "v2", "released_at": "2026-07-01" }
+  ],
+  "defs": {
+    "common-base": {
+      "id": "common-base",
+      "description": "Shared intermediate definition whose retirement date is version-scoped.",
+      "fields": [
+        {
+          "id": "base-env",
+          "output": "env",
+          "required": true,
+          "retention": "warm",
+          "sources": [ { "path": "deploy.env" } ]
+        }
+      ]
+    }
+  },
+  "contracts": {
+    "v1": {
+      "version": "1.0.0",
+      "released_at": "2026-01-20",
+      "def_lifecycle": {
+        "common-base": { "deprecated_at": "2028-01-01" }
+      },
+      "entries": [
+        {
+          "id": "base",
+          "output": "base",
+          "use_def": "common-base"
+        }
+      ]
+    },
+    "v2": {
+      "version": "2.0.0",
+      "released_at": "2026-06-20",
+      "def_lifecycle": {
+        "common-base": { "deprecated_at": "2027-01-01" }
+      },
+      "entries": [
+        {
+          "id": "base",
+          "output": "base",
+          "use_def": "common-base"
+        }
+      ]
+    }
+  },
+  "config_sets": [
+    {
+      "id": "set-alpha",
+      "records": [
+        { "id": "ic-alpha-01", "deploy": { "env": "prod-cn" } }
+      ]
+    },
+    {
+      "id": "set-beta",
+      "records": [
+        { "id": "ic-beta-01", "deploy": { "env": "prod-eu" } }
+      ]
+    }
+  ]
+}

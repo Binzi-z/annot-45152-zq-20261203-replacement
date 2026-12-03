@@ -1,0 +1,267 @@
+{
+  "tool": "logreview",
+  "schema": "logreview.report/v1",
+  "case_name": "divergence-first-entry",
+  "verdict": "compliant",
+  "summary": {
+    "contracts": 2,
+    "flags": 1,
+    "legal_combinations": 2,
+    "config_sets": 2,
+    "config_records": 4,
+    "claims": 8,
+    "required_checks": 6,
+    "protected_checks": 2,
+    "hold_checks": 8,
+    "violation_checks": 0,
+    "unknown_checks": 0,
+    "counterexample_total": 0
+  },
+  "checks": [
+    {
+      "id": "required:v1/evt-event/event",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "evt-event",
+      "output": "event",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 8,
+        "present": 8
+      }
+    },
+    {
+      "id": "required:v1/evt-trace/trace.eventId",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "evt-trace",
+      "output": "trace.eventId",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 8,
+        "present": 8
+      }
+    },
+    {
+      "id": "required:v1/user-tier/user.tier",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "user-tier",
+      "output": "user.tier",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 8,
+        "present": 8
+      }
+    },
+    {
+      "id": "protected_retention:v1/user-ssn/user.ssn",
+      "kind": "protected_retention",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "user-ssn",
+      "output": "user.ssn",
+      "status": "hold",
+      "reason": "retention cold \u003c= designated cap cold",
+      "evidence": {
+        "protected": true,
+        "retention": "cold",
+        "cap": "cold",
+        "effective_cap": "cold",
+        "source_caps": [
+          "cold"
+        ],
+        "output_rank": 3,
+        "cap_rank": 3
+      }
+    },
+    {
+      "id": "required:v2/evt-event/event",
+      "kind": "required_persistence",
+      "contract": "v2",
+      "contract_version": "2.0.0",
+      "entry": "evt-event",
+      "output": "event",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 8,
+        "present": 8
+      }
+    },
+    {
+      "id": "required:v2/evt-trace/trace.eventId",
+      "kind": "required_persistence",
+      "contract": "v2",
+      "contract_version": "2.0.0",
+      "entry": "evt-trace",
+      "output": "trace.eventId",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 8,
+        "present": 8
+      }
+    },
+    {
+      "id": "required:v2/user-tier/user.tier",
+      "kind": "required_persistence",
+      "contract": "v2",
+      "contract_version": "2.0.0",
+      "entry": "user-tier",
+      "output": "user.tier",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 8,
+        "present": 8
+      }
+    },
+    {
+      "id": "protected_retention:v2/user-ssn/user.ssn",
+      "kind": "protected_retention",
+      "contract": "v2",
+      "contract_version": "2.0.0",
+      "entry": "user-ssn",
+      "output": "user.ssn",
+      "status": "hold",
+      "reason": "retention cold \u003c= designated cap cold",
+      "evidence": {
+        "protected": true,
+        "retention": "cold",
+        "cap": "cold",
+        "effective_cap": "cold",
+        "source_caps": [
+          "cold"
+        ],
+        "output_rank": 3,
+        "cap_rank": 3
+      }
+    }
+  ],
+  "equivalence": {
+    "equivalent": false,
+    "contract_a": "v1",
+    "contract_a_version": "1.0.0",
+    "contract_b": "v2",
+    "contract_b_version": "2.0.0",
+    "compared_entries": 2,
+    "divergent_entries": 2,
+    "first_divergence": {
+      "ordinal": 1,
+      "entry_id": "evt-trace",
+      "kind": "provenance",
+      "output": "trace.eventId",
+      "component": "provenance",
+      "before": [
+        {
+          "order": 0,
+          "kind": "source",
+          "path": "log.event_id"
+        }
+      ],
+      "after": [
+        {
+          "order": 0,
+          "kind": "source",
+          "path": "log.request_id"
+        }
+      ],
+      "detail": "output \"trace.eventId\" source provenance differs:\n  A: log.event_id\n  B: log.request_id"
+    },
+    "divergences": [
+      {
+        "ordinal": 1,
+        "entry_id": "evt-trace",
+        "kind": "provenance",
+        "output": "trace.eventId",
+        "component": "provenance",
+        "before": [
+          {
+            "order": 0,
+            "kind": "source",
+            "path": "log.event_id"
+          }
+        ],
+        "after": [
+          {
+            "order": 0,
+            "kind": "source",
+            "path": "log.request_id"
+          }
+        ],
+        "detail": "output \"trace.eventId\" source provenance differs:\n  A: log.event_id\n  B: log.request_id"
+      },
+      {
+        "ordinal": 2,
+        "entry_id": "user-tier",
+        "kind": "retention",
+        "output": "user.tier",
+        "component": "retention",
+        "before": "warm",
+        "after": "cold",
+        "detail": "output \"user.tier\" retention level differs: \"warm\" -\u003e \"cold\""
+      }
+    ],
+    "release_scope": {
+      "contract_a": "v1",
+      "releases_a": [
+        {
+          "id": "rel-2026-01",
+          "released_at": "2026-01-20"
+        }
+      ],
+      "contract_b": "v2",
+      "releases_b": [
+        {
+          "id": "rel-2026-09",
+          "released_at": "2026-09-01"
+        }
+      ],
+      "affected_release_ids": [
+        "rel-2026-09"
+      ],
+      "summary": "divergence between contract v1 and v2 affects B-side releases rel-2026-09 (contract v2); A-side releases rel-2026-01 remain on v1"
+    },
+    "signature_hash": "73ed0eabd6a91827fe3af7371c8e3df36c5fb0f2069d2e34f491fcdab8223258"
+  },
+  "proof": {
+    "mode": "brute",
+    "auto_selected": true,
+    "legal_combinations": 2,
+    "config_records": 4,
+    "claims": 8,
+    "naive_claim_evaluations": 64,
+    "naive_steps": 80,
+    "combo_expansions": [
+      {
+        "combo_key": "f_pii=false",
+        "evaluations": 32,
+        "steps": 36
+      },
+      {
+        "combo_key": "f_pii=true",
+        "evaluations": 32,
+        "steps": 44
+      }
+    ],
+    "crosscheck": {
+      "mode": "shared",
+      "agree": true,
+      "compared_checks": 8
+    }
+  },
+  "canonical_hash": "890e8cabab535cb3196097a53ea06a4275b586ca784e8aaab1946e5fb67fb75f"
+}

@@ -1,0 +1,1440 @@
+{
+  "target": {
+    "kind": "entry",
+    "ref": "entry:v1:direct-07"
+  },
+  "baseline_verdict": "compliant",
+  "mutated_verdict": "compliant",
+  "baseline_nodes": 15194,
+  "mutated_nodes": 14785,
+  "fingerprint_changed": 2,
+  "removed_nodes": 409,
+  "added_nodes": 0,
+  "changed_proof_nodes": 411,
+  "diff": {
+    "changed": [
+      {
+        "key": "rollup:case",
+        "kind": "rollup",
+        "change": "changed",
+        "before_status": "compliant",
+        "after_status": "compliant",
+        "before_fingerprint": "2f4ccf2eb9160f7ac6157576f2ddce96",
+        "after_fingerprint": "fa8fe3409fcb24ff49f057117bcd4acb"
+      },
+      {
+        "key": "rollup:contract:v1",
+        "kind": "rollup",
+        "change": "changed",
+        "before_status": "hold",
+        "after_status": "hold",
+        "before_fingerprint": "e76913ddf67e66bf4be9dd179015b99b",
+        "after_fingerprint": "ad361c1c64d6ff5351bb8ca106c5ad57"
+      }
+    ],
+    "removed": [
+      {
+        "key": "check:required:v1/direct-07/out.d07",
+        "kind": "check",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "3fa4fc4791a0f113f324b5642b3f1b5d"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-01",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-02",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-03",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-04",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-05",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-06",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-07",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-08",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-09",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-10",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-11",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-12",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-beta/scale-beta-01",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-beta/scale-beta-02",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-beta/scale-beta-03",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-beta/scale-beta-04",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-beta/scale-beta-05",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-beta/scale-beta-06",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-beta/scale-beta-07",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-beta/scale-beta-08",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-beta/scale-beta-09",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-beta/scale-beta-10",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-beta/scale-beta-11",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=false,f4=false:scale-beta/scale-beta-12",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-01",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-02",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-03",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-04",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-05",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-06",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-07",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-08",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-09",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-10",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-11",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-12",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-beta/scale-beta-01",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-beta/scale-beta-02",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-beta/scale-beta-03",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-beta/scale-beta-04",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-beta/scale-beta-05",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-beta/scale-beta-06",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-beta/scale-beta-07",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-beta/scale-beta-08",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-beta/scale-beta-09",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-beta/scale-beta-10",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-beta/scale-beta-11",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=false,f3=true,f4=false:scale-beta/scale-beta-12",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-01",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-02",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-03",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-04",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-05",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-06",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-07",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-08",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-09",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-10",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-11",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-12",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-beta/scale-beta-01",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-beta/scale-beta-02",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-beta/scale-beta-03",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-beta/scale-beta-04",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-beta/scale-beta-05",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-beta/scale-beta-06",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-beta/scale-beta-07",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-beta/scale-beta-08",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-beta/scale-beta-09",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-beta/scale-beta-10",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-beta/scale-beta-11",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=false,f4=false:scale-beta/scale-beta-12",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-01",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-02",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-03",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-04",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-05",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-06",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-07",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-08",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-09",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-10",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-11",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-12",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-beta/scale-beta-01",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-beta/scale-beta-02",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-beta/scale-beta-03",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-beta/scale-beta-04",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-beta/scale-beta-05",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-beta/scale-beta-06",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-beta/scale-beta-07",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-beta/scale-beta-08",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-beta/scale-beta-09",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-beta/scale-beta-10",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-beta/scale-beta-11",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=false,f2=true,f3=true,f4=false:scale-beta/scale-beta-12",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-01",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-02",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-03",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-04",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-05",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-06",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-07",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-08",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-09",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-10",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-11",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-12",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-beta/scale-beta-01",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-beta/scale-beta-02",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-beta/scale-beta-03",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-beta/scale-beta-04",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-beta/scale-beta-05",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-beta/scale-beta-06",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-beta/scale-beta-07",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-beta/scale-beta-08",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-beta/scale-beta-09",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-beta/scale-beta-10",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-beta/scale-beta-11",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=false,f4=false:scale-beta/scale-beta-12",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-01",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-02",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-03",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-04",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-05",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-06",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-07",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-08",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-09",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-10",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-11",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-alpha/scale-alpha-12",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-beta/scale-beta-01",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-beta/scale-beta-02",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-beta/scale-beta-03",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-beta/scale-beta-04",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-beta/scale-beta-05",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-beta/scale-beta-06",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-beta/scale-beta-07",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-beta/scale-beta-08",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-beta/scale-beta-09",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-beta/scale-beta-10",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-beta/scale-beta-11",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=false,f3=true,f4=false:scale-beta/scale-beta-12",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-01",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-02",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-03",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-04",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-05",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-06",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-07",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-08",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-09",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-10",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-11",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-alpha/scale-alpha-12",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-beta/scale-beta-01",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-beta/scale-beta-02",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-beta/scale-beta-03",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-beta/scale-beta-04",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-beta/scale-beta-05",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-beta/scale-beta-06",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-beta/scale-beta-07",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-beta/scale-beta-08",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-beta/scale-beta-09",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-beta/scale-beta-10",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-beta/scale-beta-11",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=false,f4=false:scale-beta/scale-beta-12",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-01",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-02",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-03",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-04",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-05",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-06",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-07",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-08",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-09",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-10",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-11",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-alpha/scale-alpha-12",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-beta/scale-beta-01",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-beta/scale-beta-02",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-beta/scale-beta-03",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-beta/scale-beta-04",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-beta/scale-beta-05",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-beta/scale-beta-06",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-beta/scale-beta-07",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-beta/scale-beta-08",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-beta/scale-beta-09",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-beta/scale-beta-10",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-beta/scale-beta-11",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=false,f1=true,f2=true,f3=true,f4=false:scale-beta/scale-beta-12",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=true,f1=false,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-01",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=true,f1=false,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-02",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=true,f1=false,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-03",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=true,f1=false,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-04",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=true,f1=false,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-05",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=true,f1=false,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-06",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      },
+      {
+        "key": "claim:v1/direct-07/out.d07:f0=true,f1=false,f2=false,f3=false,f4=false:scale-alpha/scale-alpha-07",
+        "kind": "claim",
+        "change": "removed",
+        "before_status": "hold",
+        "before_fingerprint": "a4481e983869375e1cb5032f0abbe006"
+      }
+    ],
+    "added": null
+  },
+  "detail_truncated": true
+}

@@ -1,0 +1,87 @@
+{
+  "equivalent": false,
+  "contract_a": "v1",
+  "contract_a_version": "1.0.0",
+  "contract_b": "v2",
+  "contract_b_version": "2.0.0",
+  "compared_entries": 2,
+  "divergent_entries": 2,
+  "first_divergence": {
+    "ordinal": 1,
+    "entry_id": "evt-trace",
+    "kind": "provenance",
+    "output": "trace.eventId",
+    "component": "provenance",
+    "before": [
+      {
+        "order": 0,
+        "kind": "source",
+        "path": "log.event_id"
+      }
+    ],
+    "after": [
+      {
+        "order": 0,
+        "kind": "source",
+        "path": "log.request_id"
+      }
+    ],
+    "detail": "output \"trace.eventId\" source provenance differs:\n  A: log.event_id\n  B: log.request_id"
+  },
+  "divergences": [
+    {
+      "ordinal": 1,
+      "entry_id": "evt-trace",
+      "kind": "provenance",
+      "output": "trace.eventId",
+      "component": "provenance",
+      "before": [
+        {
+          "order": 0,
+          "kind": "source",
+          "path": "log.event_id"
+        }
+      ],
+      "after": [
+        {
+          "order": 0,
+          "kind": "source",
+          "path": "log.request_id"
+        }
+      ],
+      "detail": "output \"trace.eventId\" source provenance differs:\n  A: log.event_id\n  B: log.request_id"
+    },
+    {
+      "ordinal": 2,
+      "entry_id": "user-tier",
+      "kind": "retention",
+      "output": "user.tier",
+      "component": "retention",
+      "before": "warm",
+      "after": "cold",
+      "detail": "output \"user.tier\" retention level differs: \"warm\" -\u003e \"cold\""
+    }
+  ],
+  "release_scope": {
+    "contract_a": "v1",
+    "releases_a": [
+      {
+        "id": "rel-2026-01",
+        "released_at": "2026-01-20"
+      }
+    ],
+    "contract_b": "v2",
+    "releases_b": [
+      {
+        "id": "rel-2026-09",
+        "released_at": "2026-09-01"
+      }
+    ],
+    "affected_release_ids": [
+      "rel-2026-09"
+    ],
+    "summary": "divergence between contract v1 and v2 affects B-side releases rel-2026-09 (contract v2); A-side releases rel-2026-01 remain on v1"
+  },
+  "proof_nodes": 8,
+  "signature_hash": "73ed0eabd6a91827fe3af7371c8e3df36c5fb0f2069d2e34f491fcdab8223258"
+}

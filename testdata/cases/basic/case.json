@@ -1,0 +1,345 @@
+{
+  "schema": "logreview.case/v1",
+  "name": "basic-compliant-equivalent",
+  "description": "Flagship synthetic case: rename, nested defaulted object, conditional protected projection and declarative merge across two config sets and six legal combos; contract v1/v2 are equivalent through summary-v2 replacing summary-v1; shared common-base keeps a non-regressing deprecation date.",
+  "flags": ["f_pii", "f_extra", "f_audit"],
+  "allowed": [
+    { "f_pii": true,  "f_extra": false, "f_audit": true },
+    { "f_pii": true,  "f_extra": true,  "f_audit": true },
+    { "f_pii": false, "f_extra": true,  "f_audit": false },
+    { "f_pii": false, "f_extra": false, "f_audit": false },
+    { "f_pii": true,  "f_extra": false, "f_audit": false },
+    { "f_pii": false, "f_extra": true,  "f_audit": true }
+  ],
+  "contract_order": ["v1", "v2"],
+  "releases": [
+    { "id": "rel-2026-01", "contract": "v1", "released_at": "2026-01-20" },
+    { "id": "rel-2026-05", "contract": "v1", "released_at": "2026-05-15" },
+    { "id": "rel-2026-09", "contract": "v2", "released_at": "2026-09-01" }
+  ],
+  "alterations": [
+    { "definition": "summary-v2", "replaces": "summary-v1" }
+  ],
+  "defs": {
+    "common-base": {
+      "id": "common-base",
+      "description": "Shared nested deployment metadata used by both contract versions.",
+      "fields": [
+        {
+          "id": "base-env",
+          "output": "env",
+          "required": true,
+          "retention": "warm",
+          "sources": [ { "path": "deploy.env", "retention": "warm" } ]
+        },
+        {
+          "id": "base-region",
+          "output": "region",
+          "required": true,
+          "retention": "warm",
+          "default": "unknown",
+          "sources": [ { "path": "deploy.region", "retention": "warm" } ]
+        }
+      ]
+    },
+    "summary-v1": {
+      "id": "summary-v1",
+      "description": "Declarative merged summary mapping (version 1).",
+      "merge": "deep",
+      "fields": [
+        {
+          "id": "sum-title",
+          "output": "title",
+          "required": true,
+          "retention": "warm",
+          "sources": [ { "path": "summary.title" } ]
+        },
+        {
+          "id": "sum-count",
+          "output": "count",
+          "required": true,
+          "retention": "warm",
+          "default": 0,
+          "sources": [ { "path": "metrics.count", "retention": "warm" } ]
+        },
+        {
+          "id": "sum-profile",
+          "output": "profile",
+          "retention": "warm",
+          "merge": "deep",
+          "sources": [ { "path": "user" }, { "path": "profile_extra" } ]
+        }
+      ]
+    },
+    "summary-v2": {
+      "id": "summary-v2",
+      "description": "Replacement summary mapping with identical resolved provenance and retention.",
+      "replaces": "summary-v1",
+      "merge": "deep",
+      "fields": [
+        {
+          "id": "sum-title",
+          "output": "title",
+          "required": true,
+          "retention": "warm",
+          "sources": [ { "path": "summary.title" } ]
+        },
+        {
+          "id": "sum-count",
+          "output": "count",
+          "required": true,
+          "retention": "warm",
+          "default": 0,
+          "sources": [ { "path": "metrics.count", "retention": "warm" } ]
+        },
+        {
+          "id": "sum-profile",
+          "output": "profile",
+          "retention": "warm",
+          "merge": "deep",
+          "sources": [ { "path": "user" }, { "path": "profile_extra" } ]
+        }
+      ]
+    }
+  },
+  "contracts": {
+    "v1": {
+      "version": "1.0.0",
+      "released_at": "2026-01-15",
+      "def_lifecycle": {
+        "common-base": { "deprecated_at": "2027-06-01", "note": "first announced retirement" }
+      },
+      "entries": [
+        {
+          "id": "evt-event",
+          "output": "event",
+          "required": true,
+          "retention": "hot",
+          "note": "rename log.event -> event",
+          "sources": [ { "path": "log.event" } ]
+        },
+        {
+          "id": "evt-trace",
+          "output": "trace.eventId",
+          "required": true,
+          "retention": "hot",
+          "sources": [ { "path": "log.event_id" } ]
+        },
+        {
+          "id": "user-name",
+          "output": "user.name",
+          "required": true,
+          "retention": "warm",
+          "sources": [ { "path": "user.name" } ]
+        },
+        {
+          "id": "user-tier",
+          "output": "user.tier",
+          "required": true,
+          "retention": "warm",
+          "default": "standard",
+          "sources": [ { "path": "user.tier", "retention": "warm" } ]
+        },
+        {
+          "id": "user-ssn",
+          "output": "user.ssn",
+          "protected": true,
+          "retention": "cold",
+          "max_retention": "cold",
+          "when": { "all": [ { "flag": "f_pii", "op": "true" } ] },
+          "sources": [ { "path": "user.ssn", "retention": "cold" } ]
+        },
+        {
+          "id": "user-phone",
+          "output": "user.phone",
+          "protected": true,
+          "retention": "warm",
+          "max_retention": "warm",
+          "when": { "all": [ { "flag": "f_pii", "op": "true" } ] },
+          "sources": [ { "path": "user.phone", "retention": "warm" } ]
+        },
+        {
+          "id": "audit-trace",
+          "output": "audit.trace",
+          "retention": "cold",
+          "when": { "all": [ { "flag": "f_audit", "op": "true" } ] },
+          "sources": [ { "path": "audit.trace" } ]
+        },
+        {
+          "id": "summary",
+          "output": "summary",
+          "use_def": "summary-v1",
+          "note": "declarative merge of summary/metrics/user fragments"
+        },
+        {
+          "id": "base-meta",
+          "output": "base",
+          "use_def": "common-base"
+        }
+      ]
+    },
+    "v2": {
+      "version": "2.0.0",
+      "released_at": "2026-08-20",
+      "def_lifecycle": {
+        "common-base": { "deprecated_at": "2028-06-01", "note": "retirement moved later, never earlier" }
+      },
+      "entries": [
+        {
+          "id": "evt-event",
+          "output": "event",
+          "required": true,
+          "retention": "hot",
+          "sources": [ { "path": "log.event" } ]
+        },
+        {
+          "id": "evt-trace",
+          "output": "trace.eventId",
+          "required": true,
+          "retention": "hot",
+          "sources": [ { "path": "log.event_id" } ]
+        },
+        {
+          "id": "user-name",
+          "output": "user.name",
+          "required": true,
+          "retention": "warm",
+          "sources": [ { "path": "user.name" } ]
+        },
+        {
+          "id": "user-tier",
+          "output": "user.tier",
+          "required": true,
+          "retention": "warm",
+          "default": "standard",
+          "sources": [ { "path": "user.tier", "retention": "warm" } ]
+        },
+        {
+          "id": "user-ssn",
+          "output": "user.ssn",
+          "protected": true,
+          "retention": "cold",
+          "max_retention": "cold",
+          "when": { "all": [ { "flag": "f_pii", "op": "true" } ] },
+          "sources": [ { "path": "user.ssn", "retention": "cold" } ]
+        },
+        {
+          "id": "user-phone",
+          "output": "user.phone",
+          "protected": true,
+          "retention": "warm",
+          "max_retention": "warm",
+          "when": { "all": [ { "flag": "f_pii", "op": "true" } ] },
+          "sources": [ { "path": "user.phone", "retention": "warm" } ]
+        },
+        {
+          "id": "audit-trace",
+          "output": "audit.trace",
+          "retention": "cold",
+          "when": { "all": [ { "flag": "f_audit", "op": "true" } ] },
+          "sources": [ { "path": "audit.trace" } ]
+        },
+        {
+          "id": "summary",
+          "output": "summary",
+          "use_def": "summary-v2",
+          "note": "summary-v2 replaces summary-v1 with identical contract projection"
+        },
+        {
+          "id": "base-meta",
+          "output": "base",
+          "use_def": "common-base"
+        }
+      ]
+    }
+  },
+  "config_sets": [
+    {
+      "id": "set-alpha",
+      "records": [
+        {
+          "id": "rec-alpha-01",
+          "kind": "event",
+          "log": { "event": "login", "event_id": "evt-1001" },
+          "user": { "name": "Ada Lovelace", "tier": "gold", "ssn": "123-45-6789", "phone": "+1-555-0100" },
+          "summary": { "title": "daily-summary" },
+          "metrics": { "count": 7 },
+          "profile_extra": { "joined": "2026-01-01" },
+          "deploy": { "env": "prod-cn", "region": "cn-north" },
+          "audit": { "trace": "tr-aaa" }
+        },
+        {
+          "id": "rec-alpha-02",
+          "kind": "event",
+          "log": { "event": "logout", "event_id": "evt-1002" },
+          "user": { "name": "Grace Hopper" },
+          "summary": { "title": "weekly-summary" },
+          "deploy": { "env": "prod-cn" }
+        },
+        {
+          "id": "rec-alpha-03",
+          "kind": "event",
+          "log": { "event": "purchase", "event_id": "evt-1003" },
+          "user": { "name": "Linus Torvalds", "tier": "silver", "ssn": "999-00-1111", "phone": "+1-555-0101" },
+          "summary": { "title": "billing-summary" },
+          "metrics": { "count": 21 },
+          "profile_extra": { "plan": "pro" },
+          "deploy": { "env": "staging", "region": "cn-east" },
+          "audit": { "trace": "tr-bbb" }
+        },
+        {
+          "id": "rec-alpha-04",
+          "kind": "event",
+          "log": { "event": "heartbeat", "event_id": "evt-1004" },
+          "user": { "name": "Margaret Hamilton" },
+          "summary": { "title": "heartbeat-summary" },
+          "deploy": { "env": "prod-cn", "region": "cn-south" }
+        }
+      ]
+    },
+    {
+      "id": "set-beta",
+      "records": [
+        {
+          "id": "rec-beta-01",
+          "kind": "event",
+          "log": { "event": "login", "event_id": "evt-2001" },
+          "user": { "name": "Alan Turing", "tier": "platinum", "ssn": "111-22-3333", "phone": "+44-20-794600" },
+          "summary": { "title": "eu-summary" },
+          "metrics": { "count": 42 },
+          "profile_extra": { "region_hint": "eu-west" },
+          "deploy": { "env": "prod-eu", "region": "eu-west" },
+          "audit": { "trace": "tr-ccc" }
+        },
+        {
+          "id": "rec-beta-02",
+          "kind": "event",
+          "log": { "event": "export", "event_id": "evt-2002" },
+          "user": { "name": "Katherine Johnson", "tier": "gold" },
+          "summary": { "title": "export-summary" },
+          "metrics": { "count": 3 },
+          "deploy": { "env": "prod-us", "region": "us-east" }
+        },
+        {
+          "id": "rec-beta-03",
+          "kind": "event",
+          "log": { "event": "login", "event_id": "evt-2003" },
+          "user": { "name": "Dennis Ritchie" },
+          "summary": { "title": "merge-summary" },
+          "profile_extra": { "team": "kernel", "tags": ["c", "unix"] },
+          "deploy": { "env": "prod-us" }
+        },
+        {
+          "id": "rec-beta-04",
+          "kind": "event",
+          "log": { "event": "logout", "event_id": "evt-2004" },
+          "user": { "name": "Radia Perlman", "tier": "bronze", "ssn": "222-33-4444" },
+          "summary": { "title": "topology-summary" },
+          "metrics": { "count": 11 },
+          "deploy": { "env": "prod-cn", "region": "cn-north" },
+          "audit": { "trace": "tr-ddd" }
+        }
+      ]
+    }
+  ]
+}

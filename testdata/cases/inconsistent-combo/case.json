@@ -1,0 +1,50 @@
+{
+  "schema": "logreview.case/v1",
+  "name": "inconsistent-combo-and-condition",
+  "description": "Declarations contradict the finite flag model: a legal combo names undeclared flag f_ghost, a later combo duplicates a normalized one, and a condition references undeclared flag f_typo. The reviewer must report rule_inconsistent with the stable error codes.",
+  "flags": ["f1", "f2"],
+  "allowed": [
+    { "f1": true,  "f2": false },
+    { "f1": false, "f2": false },
+    { "f_ghost": true, "f2": true },
+    { "f1": true,  "f2": false }
+  ],
+  "contract_order": ["v1"],
+  "contracts": {
+    "v1": {
+      "version": "1.0.0",
+      "released_at": "2026-01-15",
+      "entries": [
+        {
+          "id": "flaky",
+          "output": "flaky.value",
+          "required": true,
+          "retention": "hot",
+          "when": { "all": [ { "flag": "f_typo", "op": "true" } ] },
+          "sources": [ { "path": "flaky.value" } ]
+        },
+        {
+          "id": "solid",
+          "output": "solid",
+          "required": true,
+          "retention": "hot",
+          "sources": [ { "path": "solid.value" } ]
+        }
+      ]
+    }
+  },
+  "config_sets": [
+    {
+      "id": "set-alpha",
+      "records": [
+        { "id": "ic2-alpha-01", "flaky": { "value": "x" }, "solid": { "value": "s1" } }
+      ]
+    },
+    {
+      "id": "set-beta",
+      "records": [
+        { "id": "ic2-beta-01", "flaky": { "value": "y" }, "solid": { "value": "s2" } }
+      ]
+    }
+  ]
+}

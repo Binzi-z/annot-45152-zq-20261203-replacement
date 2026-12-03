@@ -1,0 +1,37 @@
+{
+  "tool": "logreview",
+  "schema": "logreview.report/v1",
+  "case_name": "inconsistent-deprecation-regression",
+  "verdict": "rule_inconsistent",
+  "rule_errors": [
+    {
+      "code": "DEPRECATION_MOVED_EARLIER",
+      "message": "shared definition \"common-base\" deprecation moved earlier: contract v2 declares 2027-01-01 after v1 declared 2028-01-01",
+      "ref": "contracts.v2.def_lifecycle.common-base"
+    }
+  ],
+  "summary": {
+    "contracts": 2,
+    "flags": 1,
+    "legal_combinations": 0,
+    "config_sets": 2,
+    "config_records": 0,
+    "claims": 0,
+    "required_checks": 0,
+    "protected_checks": 0,
+    "hold_checks": 0,
+    "violation_checks": 0,
+    "unknown_checks": 0,
+    "counterexample_total": 0
+  },
+  "checks": [],
+  "proof": {
+    "mode": "none",
+    "legal_combinations": 0,
+    "config_records": 2,
+    "claims": 0,
+    "naive_claim_evaluations": 0,
+    "naive_steps": 0
+  },
+  "canonical_hash": "87dbc2d94af79005c7227509886e571e4e1978ff118b95093c8c3b30201e2879"
+}

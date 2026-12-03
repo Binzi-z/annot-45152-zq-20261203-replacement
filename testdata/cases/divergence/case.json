@@ -1,0 +1,123 @@
+{
+  "schema": "logreview.case/v1",
+  "name": "divergence-first-entry",
+  "description": "v2 changes the provenance of entry evt-trace (log.event_id -> log.request_id) and the retention level of user-tier (warm -> cold). The reviewer must name evt-trace as the first divergence and scope it to the v2-bound release rel-2026-09.",
+  "flags": ["f_pii"],
+  "allowed": [
+    { "f_pii": true },
+    { "f_pii": false }
+  ],
+  "contract_order": ["v1", "v2"],
+  "releases": [
+    { "id": "rel-2026-01", "contract": "v1", "released_at": "2026-01-20" },
+    { "id": "rel-2026-09", "contract": "v2", "released_at": "2026-09-01" }
+  ],
+  "contracts": {
+    "v1": {
+      "version": "1.0.0",
+      "released_at": "2026-01-15",
+      "entries": [
+        {
+          "id": "evt-event",
+          "output": "event",
+          "required": true,
+          "retention": "hot",
+          "sources": [ { "path": "log.event" } ]
+        },
+        {
+          "id": "evt-trace",
+          "output": "trace.eventId",
+          "required": true,
+          "retention": "hot",
+          "sources": [ { "path": "log.event_id" } ]
+        },
+        {
+          "id": "user-tier",
+          "output": "user.tier",
+          "required": true,
+          "retention": "warm",
+          "default": "standard",
+          "sources": [ { "path": "user.tier" } ]
+        },
+        {
+          "id": "user-ssn",
+          "output": "user.ssn",
+          "protected": true,
+          "retention": "cold",
+          "max_retention": "cold",
+          "when": { "all": [ { "flag": "f_pii", "op": "true" } ] },
+          "sources": [ { "path": "user.ssn", "retention": "cold" } ]
+        }
+      ]
+    },
+    "v2": {
+      "version": "2.0.0",
+      "released_at": "2026-08-20",
+      "entries": [
+        {
+          "id": "evt-event",
+          "output": "event",
+          "required": true,
+          "retention": "hot",
+          "sources": [ { "path": "log.event" } ]
+        },
+        {
+          "id": "evt-trace",
+          "output": "trace.eventId",
+          "required": true,
+          "retention": "hot",
+          "sources": [ { "path": "log.request_id" } ]
+        },
+        {
+          "id": "user-tier",
+          "output": "user.tier",
+          "required": true,
+          "retention": "cold",
+          "default": "standard",
+          "sources": [ { "path": "user.tier" } ]
+        },
+        {
+          "id": "user-ssn",
+          "output": "user.ssn",
+          "protected": true,
+          "retention": "cold",
+          "max_retention": "cold",
+          "when": { "all": [ { "flag": "f_pii", "op": "true" } ] },
+          "sources": [ { "path": "user.ssn", "retention": "cold" } ]
+        }
+      ]
+    }
+  },
+  "config_sets": [
+    {
+      "id": "set-alpha",
+      "records": [
+        {
+          "id": "d-alpha-01",
+          "log": { "event": "login", "event_id": "evt-9001", "request_id": "req-9001" },
+          "user": { "name": "Ada Lovelace", "tier": "gold", "ssn": "123-45-6789" }
+        },
+        {
+          "id": "d-alpha-02",
+          "log": { "event": "logout", "event_id": "evt-9002", "request_id": "req-9002" },
+          "user": { "name": "Grace Hopper" }
+        }
+      ]
+    },
+    {
+      "id": "set-beta",
+      "records": [
+        {
+          "id": "d-beta-01",
+          "log": { "event": "login", "event_id": "evt-9101", "request_id": "req-9101" },
+          "user": { "name": "Alan Turing", "tier": "platinum", "ssn": "111-22-3333" }
+        },
+        {
+          "id": "d-beta-02",
+          "log": { "event": "export", "event_id": "evt-9102", "request_id": "req-9102" },
+          "user": { "name": "Katherine Johnson" }
+        }
+      ]
+    }
+  ]
+}

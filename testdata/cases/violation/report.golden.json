@@ -1,0 +1,165 @@
+{
+  "tool": "logreview",
+  "schema": "logreview.report/v1",
+  "case_name": "violation-proved-counterexamples",
+  "verdict": "non_compliant",
+  "summary": {
+    "contracts": 1,
+    "flags": 1,
+    "legal_combinations": 2,
+    "config_sets": 2,
+    "config_records": 4,
+    "claims": 3,
+    "required_checks": 2,
+    "protected_checks": 1,
+    "hold_checks": 1,
+    "violation_checks": 2,
+    "unknown_checks": 0,
+    "counterexample_total": 6
+  },
+  "checks": [
+    {
+      "id": "required:v1/crit-token/crit.token",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "crit-token",
+      "output": "crit.token",
+      "status": "violation",
+      "reason": "required_field_not_persisted",
+      "evidence": {
+        "required": true,
+        "evaluations": 8,
+        "present": 2,
+        "absent": 6,
+        "guard_inactive": 4
+      },
+      "counterexamples": [
+        {
+          "combo_key": "f_extra=false",
+          "combo": {
+            "f_extra": false
+          },
+          "config_set": "set-alpha",
+          "record_id": "v-alpha-01",
+          "output": "crit.token",
+          "reason": "condition_guard_false"
+        },
+        {
+          "combo_key": "f_extra=false",
+          "combo": {
+            "f_extra": false
+          },
+          "config_set": "set-alpha",
+          "record_id": "v-alpha-02",
+          "output": "crit.token",
+          "reason": "condition_guard_false"
+        },
+        {
+          "combo_key": "f_extra=false",
+          "combo": {
+            "f_extra": false
+          },
+          "config_set": "set-beta",
+          "record_id": "v-beta-01",
+          "output": "crit.token",
+          "reason": "condition_guard_false"
+        },
+        {
+          "combo_key": "f_extra=false",
+          "combo": {
+            "f_extra": false
+          },
+          "config_set": "set-beta",
+          "record_id": "v-beta-02",
+          "output": "crit.token",
+          "reason": "condition_guard_false"
+        },
+        {
+          "combo_key": "f_extra=true",
+          "combo": {
+            "f_extra": true
+          },
+          "config_set": "set-alpha",
+          "record_id": "v-alpha-02",
+          "output": "crit.token",
+          "reason": "source_path_unresolved"
+        },
+        {
+          "combo_key": "f_extra=true",
+          "combo": {
+            "f_extra": true
+          },
+          "config_set": "set-beta",
+          "record_id": "v-beta-02",
+          "output": "crit.token",
+          "reason": "source_path_unresolved"
+        }
+      ],
+      "counterexample_total": 6
+    },
+    {
+      "id": "protected_retention:v1/ssn-bad-tier/pii.ssn",
+      "kind": "protected_retention",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "ssn-bad-tier",
+      "output": "pii.ssn",
+      "status": "violation",
+      "reason": "protected field retained at archive which exceeds designated layer cold (source caps [cold])",
+      "evidence": {
+        "protected": true,
+        "retention": "archive",
+        "cap": "cold",
+        "effective_cap": "cold",
+        "source_caps": [
+          "cold"
+        ],
+        "output_rank": 4,
+        "cap_rank": 3
+      }
+    },
+    {
+      "id": "required:v1/ok-field/ok",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "ok-field",
+      "output": "ok",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 8,
+        "present": 8
+      }
+    }
+  ],
+  "proof": {
+    "mode": "brute",
+    "auto_selected": true,
+    "legal_combinations": 2,
+    "config_records": 4,
+    "claims": 3,
+    "naive_claim_evaluations": 24,
+    "naive_steps": 28,
+    "combo_expansions": [
+      {
+        "combo_key": "f_extra=false",
+        "evaluations": 12,
+        "steps": 12
+      },
+      {
+        "combo_key": "f_extra=true",
+        "evaluations": 12,
+        "steps": 16
+      }
+    ],
+    "crosscheck": {
+      "mode": "shared",
+      "agree": true,
+      "compared_checks": 3
+    }
+  },
+  "canonical_hash": "b1f76642164b220e20e921f28206e276bbb399816336008b47845cfd160b9379"
+}

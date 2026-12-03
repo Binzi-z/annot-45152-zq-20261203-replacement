@@ -1,0 +1,52 @@
+{
+  "schema": "logreview.case/v1",
+  "name": "missing-evidence-gaps",
+  "description": "Well-formed declarations that cannot be proved from the offline bundle: a required field with no mapping rule at all (mapping_missing) and a required field sourced only from an external feed absent from the synthetic config sets (external_evidence_unavailable). The solid field is provably present, so the verdict is missing_evidence rather than compliant or non_compliant.",
+  "flags": ["f1"],
+  "allowed": [ { "f1": true } ],
+  "contract_order": ["v1"],
+  "evidence": ["synthetic-records"],
+  "contracts": {
+    "v1": {
+      "version": "1.0.0",
+      "released_at": "2026-01-15",
+      "entries": [
+        {
+          "id": "legacy-note",
+          "output": "legacy.note",
+          "required": true,
+          "retention": "archive",
+          "note": "declared required but no projection rule is given in the contracted syntax"
+        },
+        {
+          "id": "external-rating",
+          "output": "ext.rating",
+          "required": true,
+          "retention": "warm",
+          "sources": [ { "feed": "external-audit" } ]
+        },
+        {
+          "id": "solid",
+          "output": "solid",
+          "required": true,
+          "retention": "hot",
+          "sources": [ { "path": "solid.value" } ]
+        }
+      ]
+    }
+  },
+  "config_sets": [
+    {
+      "id": "set-alpha",
+      "records": [
+        { "id": "me-alpha-01", "solid": { "value": "present-a" } }
+      ]
+    },
+    {
+      "id": "set-beta",
+      "records": [
+        { "id": "me-beta-01", "solid": { "value": "present-b" } }
+      ]
+    }
+  ]
+}

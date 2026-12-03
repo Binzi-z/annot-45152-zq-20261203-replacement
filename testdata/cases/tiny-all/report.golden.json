@@ -1,0 +1,89 @@
+{
+  "tool": "logreview",
+  "schema": "logreview.report/v1",
+  "case_name": "tiny-all-combinations",
+  "verdict": "compliant",
+  "summary": {
+    "contracts": 1,
+    "flags": 2,
+    "legal_combinations": 4,
+    "config_sets": 2,
+    "config_records": 2,
+    "claims": 3,
+    "required_checks": 2,
+    "protected_checks": 0,
+    "hold_checks": 2,
+    "violation_checks": 0,
+    "unknown_checks": 0,
+    "counterexample_total": 0
+  },
+  "checks": [
+    {
+      "id": "required:v1/rename-x/x",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "rename-x",
+      "output": "x",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 8,
+        "present": 8
+      }
+    },
+    {
+      "id": "required:v1/nested-d/nested.d",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "nested-d",
+      "output": "nested.d",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 8,
+        "present": 8
+      }
+    }
+  ],
+  "proof": {
+    "mode": "brute",
+    "auto_selected": true,
+    "legal_combinations": 4,
+    "config_records": 2,
+    "claims": 3,
+    "naive_claim_evaluations": 24,
+    "naive_steps": 32,
+    "combo_expansions": [
+      {
+        "combo_key": "a=false,b=false",
+        "evaluations": 6,
+        "steps": 7
+      },
+      {
+        "combo_key": "a=false,b=true",
+        "evaluations": 6,
+        "steps": 7
+      },
+      {
+        "combo_key": "a=true,b=false",
+        "evaluations": 6,
+        "steps": 9
+      },
+      {
+        "combo_key": "a=true,b=true",
+        "evaluations": 6,
+        "steps": 9
+      }
+    ],
+    "crosscheck": {
+      "mode": "shared",
+      "agree": true,
+      "compared_checks": 2
+    }
+  },
+  "canonical_hash": "82eb181edfbdbcb4a685dd589895da39df356c6ba0031404da1447c2f9e45cb4"
+}

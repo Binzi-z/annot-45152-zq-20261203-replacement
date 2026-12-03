@@ -1,0 +1,89 @@
+{
+  "tool": "logreview",
+  "schema": "logreview.report/v1",
+  "case_name": "missing-evidence-gaps",
+  "verdict": "missing_evidence",
+  "summary": {
+    "contracts": 1,
+    "flags": 1,
+    "legal_combinations": 1,
+    "config_sets": 2,
+    "config_records": 2,
+    "claims": 3,
+    "required_checks": 3,
+    "protected_checks": 0,
+    "hold_checks": 1,
+    "violation_checks": 0,
+    "unknown_checks": 2,
+    "counterexample_total": 0
+  },
+  "checks": [
+    {
+      "id": "required:v1/legacy-note/legacy.note",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "legacy-note",
+      "output": "legacy.note",
+      "status": "unknown",
+      "reason": "mapping_missing",
+      "evidence": {
+        "required": true,
+        "evaluations": 2,
+        "absent": 2
+      }
+    },
+    {
+      "id": "required:v1/external-rating/ext.rating",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "external-rating",
+      "output": "ext.rating",
+      "status": "unknown",
+      "reason": "external_evidence_unavailable",
+      "evidence": {
+        "required": true,
+        "evaluations": 2,
+        "absent": 2
+      }
+    },
+    {
+      "id": "required:v1/solid/solid",
+      "kind": "required_persistence",
+      "contract": "v1",
+      "contract_version": "1.0.0",
+      "entry": "solid",
+      "output": "solid",
+      "status": "hold",
+      "reason": "persisted_across_all_legal_combinations",
+      "evidence": {
+        "required": true,
+        "evaluations": 2,
+        "present": 2
+      }
+    }
+  ],
+  "proof": {
+    "mode": "brute",
+    "auto_selected": true,
+    "legal_combinations": 1,
+    "config_records": 2,
+    "claims": 3,
+    "naive_claim_evaluations": 6,
+    "naive_steps": 4,
+    "combo_expansions": [
+      {
+        "combo_key": "f1=true",
+        "evaluations": 6,
+        "steps": 4
+      }
+    ],
+    "crosscheck": {
+      "mode": "shared",
+      "agree": true,
+      "compared_checks": 3
+    }
+  },
+  "canonical_hash": "841ef48375bfa548848b986a2204d640b7f0a2d5b4e354ee37a484d74edef2da"
+}
